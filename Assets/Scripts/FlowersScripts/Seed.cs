@@ -6,4 +6,7 @@ public class Seed : MonoBehaviour
 {
     public enum SeedType { Nebuctalys, Azelio, Biollante , Lysea , Lilly , Hearty , Yvis};
     public SeedType type;
+
+    [SerializeField] public GameObject[] Step;
+    
 }

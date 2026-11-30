@@ -6,6 +6,7 @@ using System.Collections.Generic;
 public class PlantRecipe : MonoBehaviour
 {
     private bool IsSeed = false;
+    [SerializeField] public RecipeStep RecipeStep;
 
 
     // Condition
@@ -16,27 +17,37 @@ public class PlantRecipe : MonoBehaviour
 
 
     //Check
-    public bool[] NebuctalysCheck = new bool[4];
-    public bool[] AzelioCheck = new bool[4];
-    public bool[] BiollanteCheck = new bool[5];
-    public bool[] LyseaCheck = new bool[5];
-    public bool[] LillyCheck = new bool[5];
-    public bool[] HeartyCheck = new bool[5];
-    public bool[] YvisCheck = new bool[5];
+    public bool[] NebuctalysCheck = new bool[3];
+    public bool[] AzelioCheck = new bool[5];
+    public bool[] BiollanteCheck = new bool[6];
+    public bool[] LyseaCheck = new bool[6];
+    public bool[] LillyCheck = new bool[4];
+    public bool[] HeartyCheck = new bool[8];
+    public bool[] YvisCheck = new bool[4];
 
-    private bool[] SelectedCheck;
+    public bool[] SelectedCheck;
 
     //Recette
-    private MonoScript[] Nebuctalys = new MonoScript[2];
-    private MonoScript[] Azelio = new MonoScript[4];    
-    private MonoScript[] Biollante = new MonoScript[5];
-    private MonoScript[] Lysea = new MonoScript[5];
-    private MonoScript[] Lilly = new MonoScript[3];
-    private MonoScript[] Hearty = new MonoScript[7];
-    private MonoScript[] Yvis = new MonoScript[3];
+    private MonoScript[] Nebuctalys = new MonoScript[3];
+    private MonoScript[] Azelio = new MonoScript[5];    
+    private MonoScript[] Biollante = new MonoScript[6];
+    private MonoScript[] Lysea = new MonoScript[6];
+    private MonoScript[] Lilly = new MonoScript[4];
+    private MonoScript[] Hearty = new MonoScript[8];
+    private MonoScript[] Yvis = new MonoScript[4];
+
+    private int[] NebuctalysStep = new int[4];
+    private int[] AzelioStep = new int[4];
+    private int[] BiollanteStep = new int[4];
+    private int[] LyseaStep = new int[4];
+    private int[] LillyStep = new int[4];
+    private int[] HeartyStep = new int[4];
+    private int[] YvisStep = new int[4];
+
+    public int[] SelectedStep;
 
 
-    private MonoScript[] Selected;
+    public MonoScript[] Selected;
 
     private void Start()
     {
@@ -57,43 +68,64 @@ public class PlantRecipe : MonoBehaviour
             {
                 Selected = Nebuctalys;
                 SelectedCheck = NebuctalysCheck;
+                SelectedStep = NebuctalysStep;
                 IsSeed = true;
+                Debug.Log("IsSeed = " + IsSeed +" "+ Selected.ToString());
+                RecipeStep.enabled = true;
             }
             else if(other.GetComponent<Seed>().type == Seed.SeedType.Azelio)
             {
                 Selected = Azelio;
                 SelectedCheck = AzelioCheck;
+                SelectedStep = AzelioStep;
                 IsSeed = true;
+                Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
+                RecipeStep.enabled = true;
             }
             else if(other.GetComponent<Seed>().type == Seed.SeedType.Biollante)
             {
                 Selected = Biollante;
                 SelectedCheck = BiollanteCheck;
+                SelectedStep = BiollanteStep;
                 IsSeed = true;
+                Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
+                RecipeStep.enabled = true;
             }
             else if (other.GetComponent<Seed>().type == Seed.SeedType.Lysea)
             {
                 Selected = Lysea;
                 SelectedCheck = LyseaCheck;
+                SelectedStep = LyseaStep;
                 IsSeed = true;
+                Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
+                RecipeStep.enabled = true;
             }
             else if (other.GetComponent<Seed>().type == Seed.SeedType.Lilly)
             {
                 Selected = Lilly;
                 SelectedCheck = LillyCheck;
+                SelectedStep = LillyStep;
                 IsSeed = true;
+                Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
+                RecipeStep.enabled = true;
             }
             else if (other.GetComponent<Seed>().type == Seed.SeedType.Hearty)
             {
                 Selected = Hearty;
                 SelectedCheck = HeartyCheck;
+                SelectedStep = HeartyStep;
                 IsSeed = true;
+                Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
+                RecipeStep.enabled = true;
             }
             else if (other.GetComponent<Seed>().type == Seed.SeedType.Yvis)
             {
                 Selected = Yvis;
                 SelectedCheck = YvisCheck;
+                SelectedStep = YvisStep;
                 IsSeed = true;
+                Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
+                RecipeStep.enabled = true;
             }
         }
     }
@@ -103,6 +135,11 @@ public class PlantRecipe : MonoBehaviour
         Nebuctalys[0] = Shadow;
         Nebuctalys[1] = Fertilizer;
         Nebuctalys[2] = Water;
+        NebuctalysStep[0] = 1;
+        NebuctalysStep[1] = 2;
+        NebuctalysStep[2] = 3;
+        NebuctalysStep[3] = 10;
+
     }
     void AzeSetup()
     {
@@ -111,6 +148,10 @@ public class PlantRecipe : MonoBehaviour
         Azelio[2] = Fertilizer;
         Azelio[3] = Water;
         Azelio[4] = Water;
+        AzelioStep[0] = 2;
+        AzelioStep[1] = 4;
+        AzelioStep[2] = 5;
+        AzelioStep[3] = 10;
     }
 
     void BioSetup()
@@ -121,6 +162,10 @@ public class PlantRecipe : MonoBehaviour
         Biollante[3] = Fertilizer;
         Biollante[4] = null;
         Biollante[5] = Fertilizer;
+        BiollanteStep[0] = 2;
+        BiollanteStep[1] = 5;
+        BiollanteStep[2] = 6;
+        BiollanteStep[3] = 10;
     }
 
     void LysSetup()
@@ -131,6 +176,10 @@ public class PlantRecipe : MonoBehaviour
         Lysea[3] = Shadow;
         Lysea[4] = Fertilizer;
         Lysea[5] = Sun;
+        LyseaStep[0] = 2;
+        LyseaStep[1] = 4;
+        LyseaStep[2] = 6;
+        LyseaStep[3] = 10;
     }
 
     void LilSetup()
@@ -139,6 +188,10 @@ public class PlantRecipe : MonoBehaviour
         Lilly[1] = Water;
         Lilly[2] = null;
         Lilly[3] = Fertilizer;
+        LillyStep[0] = 1;
+        LillyStep[1] = 3;
+        LillyStep[2] = 4;
+        LillyStep[3] = 10;
     }
 
     void HeaSetup()
@@ -151,6 +204,10 @@ public class PlantRecipe : MonoBehaviour
         Hearty[5] = Water;
         Hearty[6] = null;
         Hearty[7] = Fertilizer;
+        HeartyStep[0] = 3;
+        HeartyStep[1] = 5;
+        HeartyStep[2] = 8;
+        HeartyStep[3] = 10;
     }
 
     void YviSetup()
@@ -159,19 +216,11 @@ public class PlantRecipe : MonoBehaviour
         Yvis[1] = null;
         Yvis[2] = Water;
         Yvis[3] = Fertilizer;
-    }
+        YvisStep[0] = 2;
+        YvisStep[1] = 3;
+        YvisStep[2] = 4;
+        YvisStep[3] = 10;
 
-    void DoDelayAction(float delayTime)
-    {
-        StartCoroutine(DelayAction(delayTime));
-    }
-
-    IEnumerator DelayAction(float delayTime)
-    {
-        //Wait for the specified delay time before continuing.
-        yield return new WaitForSeconds(delayTime);
-
-        //Do the action after the delay time has finished.
     }
 
 }
