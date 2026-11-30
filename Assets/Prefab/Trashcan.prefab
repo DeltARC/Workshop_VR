@@ -70,11 +70,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5922075173813936882, guid: f19afd8fb51511c469e7d3b1c3b2393e, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 5922075173813936882, guid: f19afd8fb51511c469e7d3b1c3b2393e, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0.7071068
       objectReference: {fileID: 0}
     - target: {fileID: 5922075173813936882, guid: f19afd8fb51511c469e7d3b1c3b2393e, type: 3}
       propertyPath: m_LocalRotation.z
@@ -186,8 +186,8 @@ MonoBehaviour:
   m_Handle: {fileID: 8609169897745001792}
   m_Value: 0
   m_LockToValue: 1
-  m_MaxAngle: 90
-  m_MinAngle: 0
+  m_MaxAngle: 0
+  m_MinAngle: -90
   m_OnLeverActivate:
     m_PersistentCalls:
       m_Calls: []
@@ -209,7 +209,7 @@ MonoBehaviour:
   lever: {fileID: 1936725988453834535}
   leverInitialAngle: -90
   leverActiveAngle: 0
-  objectToRotate: {fileID: 8609169897745001792}
+  objectToRotate: {fileID: 3581449796403983146}
   rotationAmount: {x: 90, y: 0, z: 0}
   rotationDuration: 3.2
   returnDuration: 3.2
