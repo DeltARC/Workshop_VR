@@ -3248,6 +3248,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
   type: 0
+  Step: []
 --- !u!114 &405438628
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5702,6 +5703,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 2624256376085861283, guid: 334d72a725345b64ca1c4fe69189be68, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.171
+      objectReference: {fileID: 0}
     - target: {fileID: 8591198049412213077, guid: 334d72a725345b64ca1c4fe69189be68, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.112
@@ -5747,7 +5752,8 @@ PrefabInstance:
       value: Trash
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 6374754754632355785, guid: 334d72a725345b64ca1c4fe69189be68, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 334d72a725345b64ca1c4fe69189be68, type: 3}
@@ -9586,6 +9592,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Seed
   type: 0
+  Step: []
 --- !u!114 &1661498501
 MonoBehaviour:
   m_ObjectHideFlags: 0
