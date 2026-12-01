@@ -72,15 +72,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -1.211
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.407
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.064
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
       propertyPath: m_LocalRotation.w
@@ -189,6 +189,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
       insertIndex: -1
       addedObject: {fileID: 428289717246010413}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5468855014707494519}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3642099705538666203}
   m_SourcePrefab: {fileID: 100100000, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
 --- !u!1 &3556117526336630458 stripped
 GameObject:
@@ -372,6 +378,32 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.17140996, y: 0.042387024, z: 0.33474308}
   m_Center: {x: 0.00021761656, y: 0.0019336715, z: 0.032881945}
+--- !u!114 &5468855014707494519
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3556117526336630458}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce0670dcd44e4f640ab903d2b2a59f2a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::RespawnableObject
+  SpawnLocation: {x: 0, y: 0, z: 0}
+--- !u!114 &3642099705538666203
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3556117526336630458}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5a4c2890684c37748abd0186523b0aae, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ShearCut
+  detectionRadius: 0.2
 --- !u!4 &4184423084312605696 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2efc81ecef5ee92489c01fd19fc63e88, type: 3}
