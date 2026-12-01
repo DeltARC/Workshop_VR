@@ -71,6 +71,7 @@ public class SnapPot : MonoBehaviour
         PlayRandomPlacingSound();
 
         // Dit au pot qu'il est au soleil (ou pas dcp)
+        if (isItSunnyHere == true)
         currentPot.sunbathing();
     }
 

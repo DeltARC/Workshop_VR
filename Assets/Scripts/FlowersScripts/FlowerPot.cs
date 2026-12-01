@@ -40,7 +40,8 @@ public class FlowerPot : MonoBehaviour
 
     public void sunbathing()
     {
-
+        isSun = true;
+        Debug.Log("issun");
     }
 
 }
