@@ -28,7 +28,6 @@ public class LeverRotation : MonoBehaviour
 
     private void Awake()
     {
-        // Aligner les limites du XRLever sur nos angles
         lever.minAngle = leverInitialAngle;
         lever.maxAngle = leverActiveAngle;
     }
@@ -64,15 +63,12 @@ public class LeverRotation : MonoBehaviour
 
         Quaternion targetObjectRotation =
             initialObjectRotation * Quaternion.Euler(rotationAmount);
-
-        // Attendre que le levier atteigne réellement +50°
         while (lever.isSelected &&
                GetHandleAngle() < leverActiveAngle - 1f)
         {
             yield return null;
         }
 
-        // Si le joueur relâche avant d'atteindre +50°
         if (!lever.isSelected)
         {
             lever.value = false;
@@ -80,7 +76,6 @@ public class LeverRotation : MonoBehaviour
             yield break;
         }
 
-        // Animation de l'objet uniquement
         PlayActivationSound();
 
         yield return AnimateObject(
@@ -89,11 +84,9 @@ public class LeverRotation : MonoBehaviour
             rotationDuration
         );
 
-        // Attendre que le joueur relâche
         while (lever.isSelected)
             yield return null;
 
-        // Animation retour
         PlayActivationSound();
 
         yield return AnimateBoth(
@@ -104,7 +97,6 @@ public class LeverRotation : MonoBehaviour
             returnDuration
         );
 
-        // Réinitialiser la valeur
         lever.value = false;
 
         isAnimating = false;
