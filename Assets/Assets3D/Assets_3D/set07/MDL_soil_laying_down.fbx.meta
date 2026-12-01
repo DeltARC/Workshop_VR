@@ -3,7 +3,12 @@ guid: 4bb8d5728dce96b42befcdff7bb7cfa6
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Mio3CheckerMapMat_4096
+    second: {fileID: 2100000, guid: e9d0f80e987edce498ec19c88cb53a08, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
