@@ -9,13 +9,34 @@ public class RecipeStep : MonoBehaviour
     [SerializeField]public SeedDetect SeedDetect;
     int i = 0;
     int indexStep = 0;
+    bool delayactive = false;
+    bool next = false;
+
+    private void Update()
+    {
+        if (RecipeSelected.Selected[i] == RecipeSelected.Wait && delayactive == false)
+        {
+            Debug.Log("wait 30s");
+            delayactive = true;
+            DoDelayAction(30);
+            
+            
+        }
+
+        if (i == RecipeSelected.SelectedStep[indexStep] && next == false)
+        {
+            next = true;
+
+            nextstep();
+        }
+    }
 
 
     private void OnTriggerEnter(Collider other)
     {
 
         //Debug.Log(other.GetComponent(RecipeSelected.Selected[i].GetClass()));
-        Debug.Log("Step to grow = "+ RecipeSelected.SelectedStep[indexStep]);
+        //Debug.Log("Step to grow = "+ RecipeSelected.SelectedStep[indexStep]);
 
         
 
@@ -26,16 +47,39 @@ public class RecipeStep : MonoBehaviour
                 RecipeSelected.SelectedCheck[i] = true;
                 i++;
                 Debug.Log(" I = "+i);
-            }
+            } 
 
-            
         }
 
-        if (i == RecipeSelected.SelectedStep[indexStep])
-        {
-            SeedDetect.Seed.GetComponent<Seed>().Step[indexStep].gameObject.SetActive(true);
-            indexStep++;
-            Debug.Log(" indexStep = " + i);
-        }
+        
+
+        
     }
+
+
+    void DoDelayAction(float delayTime)
+    {
+        StartCoroutine(DelayAction(delayTime));
+    }
+
+    IEnumerator DelayAction(float delayTime)
+    {
+        //Wait for the specified delay time before continuing.
+        yield return new WaitForSeconds(delayTime);
+        RecipeSelected.SelectedCheck[i] = true;
+        i++;
+        Debug.Log(" I = " + i);
+        delayactive = false;
+        //Do the action after the delay time has finished.
+    }
+
+    void nextstep()
+    {
+        SeedDetect.Seed.GetComponent<Seed>().Step[indexStep].gameObject.SetActive(true);
+        indexStep++;
+        Debug.Log(" indexStep = " + i);
+        next = false;
+
+    }
+
 }

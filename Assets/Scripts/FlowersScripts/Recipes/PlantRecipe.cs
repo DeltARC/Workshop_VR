@@ -14,6 +14,7 @@ public class PlantRecipe : MonoBehaviour
     public MonoScript Sun;
     public MonoScript Shadow;
     public MonoScript Fertilizer;
+    public MonoScript Wait;
 
 
     //Check
@@ -157,10 +158,10 @@ public class PlantRecipe : MonoBehaviour
     void BioSetup()
     {
         Biollante[0] = Sun;
-        Biollante[1] = null;
+        Biollante[1] = Wait;
         Biollante[2] = Fertilizer;
         Biollante[3] = Fertilizer;
-        Biollante[4] = null;
+        Biollante[4] = Wait;
         Biollante[5] = Fertilizer;
         BiollanteStep[0] = 2;
         BiollanteStep[1] = 5;
@@ -171,7 +172,7 @@ public class PlantRecipe : MonoBehaviour
     void LysSetup()
     {
         Lysea[0] = Sun;
-        Lysea[1] = null;
+        Lysea[1] = Wait;
         Lysea[2] = Water;
         Lysea[3] = Shadow;
         Lysea[4] = Fertilizer;
@@ -186,7 +187,7 @@ public class PlantRecipe : MonoBehaviour
     {
         Lilly[0] = Sun;
         Lilly[1] = Water;
-        Lilly[2] = null;
+        Lilly[2] = Wait;
         Lilly[3] = Fertilizer;
         LillyStep[0] = 1;
         LillyStep[1] = 3;
@@ -198,11 +199,11 @@ public class PlantRecipe : MonoBehaviour
     {
         Hearty[0] = Sun;
         Hearty[1] = Water;
-        Hearty[2] = null;
+        Hearty[2] = Wait;
         Hearty[3] = Fertilizer;
         Hearty[4] = Shadow;
         Hearty[5] = Water;
-        Hearty[6] = null;
+        Hearty[6] = Wait;
         Hearty[7] = Fertilizer;
         HeartyStep[0] = 3;
         HeartyStep[1] = 5;
@@ -213,7 +214,7 @@ public class PlantRecipe : MonoBehaviour
     void YviSetup()
     {
         Yvis[0] = Shadow;
-        Yvis[1] = null;
+        Yvis[1] = Wait;
         Yvis[2] = Water;
         Yvis[3] = Fertilizer;
         YvisStep[0] = 2;
