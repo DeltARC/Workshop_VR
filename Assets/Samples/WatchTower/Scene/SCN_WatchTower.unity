@@ -803,7 +803,7 @@ GameObject:
   m_Component:
   - component: {fileID: 47805038}
   m_Layer: 0
-  m_Name: ====PARALLAXE====
+  m_Name: PARALLAXE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -3371,7 +3371,7 @@ GameObject:
   m_Component:
   - component: {fileID: 397809810}
   m_Layer: 0
-  m_Name: ====SEED====
+  m_Name: SEEDS
   m_TagString: Untagged
   m_Icon: {fileID: 5132851093641282708, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
@@ -6701,7 +6701,7 @@ GameObject:
   m_Component:
   - component: {fileID: 881601144}
   m_Layer: 0
-  m_Name: ====LANDSCAPE====
+  m_Name: LANDSCAPE
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -10428,7 +10428,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1293073602}
   m_Layer: 0
-  m_Name: ===POT_PLACEMENT===
+  m_Name: POT_PLACEMENT
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -13321,7 +13321,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1686474785}
   m_Layer: 0
-  m_Name: ====COLLIDERS====
+  m_Name: COLLIDERS
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -14559,7 +14559,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1831951582}
   m_Layer: 0
-  m_Name: <=== Level Design ===>
+  m_Name: <=== LEVEL DESIGN ===>
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
