@@ -1267,10 +1267,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: PotPlacement 1 (8)
       objectReference: {fileID: 0}
-    - target: {fileID: 6262709057008088088, guid: a898b869ad35d5449bc46805a8210580, type: 3}
-      propertyPath: isItSunnyHere
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9020142729655689850, guid: a898b869ad35d5449bc46805a8210580, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.324
@@ -3853,10 +3849,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: PotPlacement 1
       objectReference: {fileID: 0}
-    - target: {fileID: 6262709057008088088, guid: a898b869ad35d5449bc46805a8210580, type: 3}
-      propertyPath: isItSunnyHere
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 9020142729655689850, guid: a898b869ad35d5449bc46805a8210580, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.293
@@ -4869,7 +4861,7 @@ Transform:
   m_GameObject: {fileID: 836756926}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -2.03, y: 0, z: 1.01}
+  m_LocalPosition: {x: -2.03, y: 0, z: 2.09}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -5351,13 +5343,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 927355655}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -2.34, y: 0, z: -3.33}
+  m_LocalRotation: {x: 0, y: -0.38268343, z: 0, w: 0.92387956}
+  m_LocalPosition: {x: 2.411, y: 0, z: 3.099}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1831951582}
-  m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: -45, z: 0}
 --- !u!65 &927355657
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -6224,10 +6216,6 @@ PrefabInstance:
     - target: {fileID: 2383828409331229793, guid: a898b869ad35d5449bc46805a8210580, type: 3}
       propertyPath: m_Name
       value: PotPlacement 1 (6)
-      objectReference: {fileID: 0}
-    - target: {fileID: 6262709057008088088, guid: a898b869ad35d5449bc46805a8210580, type: 3}
-      propertyPath: isItSunnyHere
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9020142729655689850, guid: a898b869ad35d5449bc46805a8210580, type: 3}
       propertyPath: m_LocalPosition.x
@@ -8492,10 +8480,6 @@ PrefabInstance:
     - target: {fileID: 2383828409331229793, guid: a898b869ad35d5449bc46805a8210580, type: 3}
       propertyPath: m_Name
       value: PotPlacement 1 (7)
-      objectReference: {fileID: 0}
-    - target: {fileID: 6262709057008088088, guid: a898b869ad35d5449bc46805a8210580, type: 3}
-      propertyPath: isItSunnyHere
-      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9020142729655689850, guid: a898b869ad35d5449bc46805a8210580, type: 3}
       propertyPath: m_LocalPosition.x

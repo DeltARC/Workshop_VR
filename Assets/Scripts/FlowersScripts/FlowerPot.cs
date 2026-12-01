@@ -38,9 +38,6 @@ public class FlowerPot : MonoBehaviour
         Debug.Log("Perfect seed");
     }
 
-    public void sunbathing()
-    {
-        if (other.get)
-    }
+
 
 }
