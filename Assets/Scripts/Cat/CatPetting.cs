@@ -14,7 +14,11 @@ public class CatPetting : MonoBehaviour
 
     private void OnTriggerStay(Collider other)
     {
-        Debug.Log("Trigger détecté : " + other.name + " | Tag : " + other.tag);
+        Debug.Log(
+            "Objet : " + other.name +
+            " | Parent : " + other.transform.parent?.name +
+            " | Rigidbody : " + other.attachedRigidbody?.name
+        );
         if (!other.CompareTag("Hand"))
             return;
 
