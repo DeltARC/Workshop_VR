@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 9031775881104408019}
   - component: {fileID: 1322277281478644436}
   - component: {fileID: 6989731843683980048}
+  - component: {fileID: 984006247279423389}
   m_Layer: 0
   m_Name: SphereProjectile
   m_TagString: Object
@@ -180,3 +181,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fb2cb41e571b32b4da055ee98b27eab1, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Objects
+--- !u!114 &984006247279423389
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9031775881104408046}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 028a982e0a22ad246b36f3d348c3835b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WaterBall
