@@ -1,9 +1,14 @@
 fileFormatVersion: 2
-guid: e791d613279f08f46a609323b96b6c29
+guid: ebd786d9016f40549aae05629dc5e444
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_Azelio_set.001
+    second: {fileID: 2100000, guid: e98855f6e1b5e804bb5f3716f7970d79, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0

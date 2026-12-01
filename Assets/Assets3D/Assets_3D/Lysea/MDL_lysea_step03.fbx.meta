@@ -7,7 +7,7 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Mio3CheckerMapMat_4096
+      name: M_lysea
     second: {fileID: 2100000, guid: 83754cbae68a67348b4aec63ca2db71a, type: 2}
   materials:
     materialImportMode: 2
