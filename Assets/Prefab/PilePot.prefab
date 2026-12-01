@@ -303,6 +303,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2075246921870954975, guid: c5b69bf4a6de4e247a9290201d17b9e5, type: 3}
+      propertyPath: ReactingPot
+      value: 
+      objectReference: {fileID: 7019927954142767577}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -324,6 +328,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e2a9b8727269584c97f432975cd199b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlowerPot
+--- !u!114 &7019927954142767577 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7363937059391805220, guid: c5b69bf4a6de4e247a9290201d17b9e5, type: 3}
+  m_PrefabInstance: {fileID: 529805152499121917}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a026e03e29a3db94fab90db4bf2634f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReactingPot
 --- !u!1001 &1014962589254679196
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -465,6 +480,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2075246921870954975, guid: c5b69bf4a6de4e247a9290201d17b9e5, type: 3}
+      propertyPath: ReactingPot
+      value: 
+      objectReference: {fileID: 7526814097778238812}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -486,6 +505,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3e2a9b8727269584c97f432975cd199b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlowerPot
+--- !u!114 &7526814097778238812 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7363937059391805220, guid: c5b69bf4a6de4e247a9290201d17b9e5, type: 3}
+  m_PrefabInstance: {fileID: 1028342672422302328}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a026e03e29a3db94fab90db4bf2634f3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReactingPot
 --- !u!1001 &2186983243422165708
 PrefabInstance:
   m_ObjectHideFlags: 0

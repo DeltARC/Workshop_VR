@@ -38,17 +38,4 @@ public class RecipeStep : MonoBehaviour
             Debug.Log(" indexStep = " + i);
         }
     }
-
-    void DoDelayAction(float delayTime)
-    {
-        StartCoroutine(DelayAction(delayTime));
-    }
-
-    IEnumerator DelayAction(float delayTime)
-    {
-        //Wait for the specified delay time before continuing.
-        yield return new WaitForSeconds(delayTime);
-
-        //Do the action after the delay time has finished.
-    }
 }

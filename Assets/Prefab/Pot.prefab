@@ -556,6 +556,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeedDetect
   Isplant: 0
+  ReactingPot: {fileID: 7363937059391805220}
   Pot: {fileID: 236643206157429042}
   Seed: {fileID: 0}
 --- !u!114 &-3891534167017084297
