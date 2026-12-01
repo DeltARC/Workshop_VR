@@ -40,7 +40,7 @@ public class FlowerPot : MonoBehaviour
 
     public void sunbathing()
     {
-        
+
     }
 
 }
