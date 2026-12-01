@@ -11,7 +11,7 @@ public class SnapPot : MonoBehaviour
     private XRGrabInteractable currentGrab;
 
     private bool isInsideZone = false;
-    [SerializeField] private bool isItSunnyHere = false;
+    [SerializeField] public bool isItSunnyHere = false;
 
     [Header("Placing Sounds")]
     [SerializeField] private AudioSource audioSource;
@@ -69,6 +69,9 @@ public class SnapPot : MonoBehaviour
         Debug.Log("Pot aligned !");
 
         PlayRandomPlacingSound();
+
+        // Dit au pot qu'il est au soleil (ou pas dcp)
+
     }
 
     private void PlayRandomPlacingSound()
