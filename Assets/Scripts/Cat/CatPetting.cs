@@ -14,11 +14,6 @@ public class CatPetting : MonoBehaviour
 
     private void OnTriggerStay(Collider other)
     {
-        Debug.Log(
-            "Objet : " + other.name +
-            " | Parent : " + other.transform.parent?.name +
-            " | Rigidbody : " + other.attachedRigidbody?.name
-        );
         if (!other.CompareTag("Hand"))
             return;
 
@@ -44,5 +39,10 @@ public class CatPetting : MonoBehaviour
     private void OnTriggerExit(Collider other)
     {
         previousPositions.Remove(other);
+    }
+
+    private void OnTriggerEnter(Collider other)
+    {
+        Debug.Log("Collision : " + other.name);
     }
 }
