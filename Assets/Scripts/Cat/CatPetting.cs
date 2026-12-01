@@ -14,6 +14,7 @@ public class CatPetting : MonoBehaviour
 
     private void OnTriggerStay(Collider other)
     {
+        Debug.Log("Trigger détecté : " + other.name + " | Tag : " + other.tag);
         if (!other.CompareTag("Hand"))
             return;
 
@@ -26,6 +27,7 @@ public class CatPetting : MonoBehaviour
         }
 
         float movement = Vector3.Distance(previousPositions[other], currentPosition);
+        Debug.Log("mouvement détecté : " + movement);
         previousPositions[other] = currentPosition;
 
         if (movement > movementThreshold && Time.time >= nextReactionTime)
