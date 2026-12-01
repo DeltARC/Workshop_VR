@@ -299,6 +299,7 @@ PrefabInstance:
       addedObject: {fileID: -884597776927438637}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 599381c7e3dc0e345ab7f65991a8fd82, type: 3}
       insertIndex: -1
+<<<<<<< Updated upstream
       addedObject: {fileID: 5138888107134627611}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 599381c7e3dc0e345ab7f65991a8fd82, type: 3}
       insertIndex: -1
@@ -306,6 +307,15 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 599381c7e3dc0e345ab7f65991a8fd82, type: 3}
       insertIndex: -1
       addedObject: {fileID: -3891534167017084297}
+=======
+      addedObject: {fileID: 2056992692478753641}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 599381c7e3dc0e345ab7f65991a8fd82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7327432522379181046}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 599381c7e3dc0e345ab7f65991a8fd82, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8094084024923646341}
+>>>>>>> Stashed changes
   m_SourcePrefab: {fileID: 100100000, guid: 599381c7e3dc0e345ab7f65991a8fd82, type: 3}
 --- !u!1 &236643206157429042 stripped
 GameObject:
@@ -516,7 +526,27 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RespawnableObject
   SpawnLocation: {x: 0, y: 0, z: 0}
+<<<<<<< Updated upstream
 --- !u!114 &5138888107134627611
+=======
+--- !u!114 &2056992692478753641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 236643206157429042}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0c95bfe26c7b6b140a635da0225f4254, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SeedDetect
+  Isplant: 0
+  Pot: {fileID: 236643206157429042}
+  ReactingPot: {fileID: 7363937059391805220}
+  Seed: {fileID: 0}
+--- !u!114 &7327432522379181046
+>>>>>>> Stashed changes
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -528,7 +558,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1565a7b67139e1d459eed3e9d870eb46, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantRecipe
+<<<<<<< Updated upstream
   RecipeStep: {fileID: -3891534167017084297}
+=======
+  RecipeStep: {fileID: 8094084024923646341}
+>>>>>>> Stashed changes
   Water: {fileID: 11500000, guid: 028a982e0a22ad246b36f3d348c3835b, type: 3}
   Sun: {fileID: 11500000, guid: e37c2f2e954223e47ab37c01d9a69ac4, type: 3}
   Shadow: {fileID: 11500000, guid: 9c27288b623d4bb48b8e7726e1267a0a, type: 3}
@@ -543,6 +577,7 @@ MonoBehaviour:
   SelectedCheck: 
   SelectedStep: 
   Selected: []
+<<<<<<< Updated upstream
 --- !u!114 &2075246921870954975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -559,6 +594,9 @@ MonoBehaviour:
   Pot: {fileID: 236643206157429042}
   Seed: {fileID: 0}
 --- !u!114 &-3891534167017084297
+=======
+--- !u!114 &8094084024923646341
+>>>>>>> Stashed changes
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -570,8 +608,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ed1b1ef58c790694485e41b4e0cae7fe, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RecipeStep
+<<<<<<< Updated upstream
   RecipeSelected: {fileID: 5138888107134627611}
   SeedDetect: {fileID: 2075246921870954975}
+=======
+  RecipeSelected: {fileID: 7327432522379181046}
+  SeedDetect: {fileID: 2056992692478753641}
+>>>>>>> Stashed changes
 --- !u!4 &577420705867871112 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 599381c7e3dc0e345ab7f65991a8fd82, type: 3}

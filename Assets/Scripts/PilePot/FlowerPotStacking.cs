@@ -15,6 +15,7 @@ public class FlowerPotStack : MonoBehaviour
 
     private int currentTopIndex;
 
+    
     private void Start()
     {
         currentTopIndex = pots.Count - 1;
@@ -39,6 +40,10 @@ public class FlowerPotStack : MonoBehaviour
             {
                 OnPotGrabbed(capturedPot);
                 PlayRandomGrabSound();
+                if (gameObject.GetComponent<Rigidbody>().useGravity == false)
+                {
+                    gameObject.GetComponent<Rigidbody>().isKinematic = true;
+                }
             });
 
             // Détecter le relâchement du pot
@@ -56,6 +61,8 @@ public class FlowerPotStack : MonoBehaviour
 
     private void OnPotGrabbed(FlowerPot pot)
     {
+        
+
         if (currentTopIndex < 0 || pots[currentTopIndex] != pot)
             return;
 
@@ -75,6 +82,7 @@ public class FlowerPotStack : MonoBehaviour
         }
     }
 
+    
     private IEnumerator KeepPhysicsActive(FlowerPot pot)
     {
         // Attendre que le XRGrabInteractable termine son traitement
@@ -85,6 +93,7 @@ public class FlowerPotStack : MonoBehaviour
         if (rb != null)
             rb.isKinematic = false;
     }
+    
 
     private void PlayRandomGrabSound()
     {
