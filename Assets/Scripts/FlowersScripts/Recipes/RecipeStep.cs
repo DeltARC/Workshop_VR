@@ -13,6 +13,7 @@ public class RecipeStep : MonoBehaviour
     bool next = false;
 
     [SerializeField] public ParticleSystem UpgradeParticles;
+    [SerializeField] public AudioSource UpgradeSound;
 
     private void Update()
     {
@@ -84,6 +85,7 @@ public class RecipeStep : MonoBehaviour
 
 
         UpgradeParticles.Play();
+        UpgradeSound.Play();
 
         
     }
