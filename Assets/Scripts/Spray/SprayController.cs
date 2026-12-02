@@ -9,6 +9,7 @@ public class SprayController : MonoBehaviour
     [SerializeField] private Transform trigger;
     [SerializeField] private Transform sprayPoint;
     [SerializeField] private GameObject spraySphere;
+    [SerializeField] private ParticleSystem sprayParticles;
 
     [Header("Trigger Settings")]
     [SerializeField] private float triggerAngle = 30f;
@@ -141,5 +142,6 @@ public class SprayController : MonoBehaviour
         spraySphere.transform.rotation = sprayPoint.rotation;
 
         spraySphere.SetActive(true);
+        sprayParticles.Play();
     }
 }
