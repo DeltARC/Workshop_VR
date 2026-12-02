@@ -16,21 +16,21 @@ public class RecipeStep : MonoBehaviour
 
     private void Update()
     {
-        if (RecipeSelected.Selected[i] == RecipeSelected.Wait && delayactive == false)
-        {
-            Debug.Log("wait 30s");
-            delayactive = true;
-            DoDelayAction(30);
-
-
-        }
-
         if (i == RecipeSelected.SelectedStep[indexStep] && next == false)
         {
             next = true;
 
             nextstep();
         }
+
+        if (RecipeSelected.Selected[i] == RecipeSelected.Wait && delayactive == false)
+        {
+            Debug.Log("wait 30s");
+            delayactive = true;
+            DoDelayAction(30);
+        }
+
+        
     }
 
 
@@ -79,11 +79,13 @@ public class RecipeStep : MonoBehaviour
     {
         SeedDetect.Seed.GetComponent<Seed>().Step[indexStep].gameObject.SetActive(true);
         indexStep++;
-        Debug.Log(" indexStep = " + i);
+        Debug.Log(" indexStep = " + indexStep);
+        next = false;
+
 
         UpgradeParticles.Play();
 
-        next = false;
+        
     }
 
 }
