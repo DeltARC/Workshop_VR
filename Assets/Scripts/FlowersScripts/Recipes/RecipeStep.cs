@@ -5,12 +5,14 @@ using Unity.XR.CoreUtils;
 
 public class RecipeStep : MonoBehaviour
 {
-    [SerializeField]public PlantRecipe RecipeSelected;
-    [SerializeField]public SeedDetect SeedDetect;
+    [SerializeField] public PlantRecipe RecipeSelected;
+    [SerializeField] public SeedDetect SeedDetect;
     int i = 0;
     int indexStep = 0;
     bool delayactive = false;
     bool next = false;
+
+    [SerializeField] public ParticleSystem UpgradeParticles;
 
     private void Update()
     {
@@ -19,8 +21,8 @@ public class RecipeStep : MonoBehaviour
             Debug.Log("wait 30s");
             delayactive = true;
             DoDelayAction(30);
-            
-            
+
+
         }
 
         if (i == RecipeSelected.SelectedStep[indexStep] && next == false)
@@ -38,22 +40,22 @@ public class RecipeStep : MonoBehaviour
         //Debug.Log(other.GetComponent(RecipeSelected.Selected[i].GetClass()));
         //Debug.Log("Step to grow = "+ RecipeSelected.SelectedStep[indexStep]);
 
-        
 
-        if (i <= RecipeSelected.Selected.Length) {
+
+        if (i <= RecipeSelected.Selected.Length)
+        {
 
             if (other.GetComponent(RecipeSelected.Selected[i].GetClass()))
             {
                 RecipeSelected.SelectedCheck[i] = true;
                 i++;
-                Debug.Log(" I = "+i);
-            } 
-
+                Debug.Log(" I = " + i);
+            }
         }
 
-        
 
-        
+
+
     }
 
 
@@ -78,8 +80,10 @@ public class RecipeStep : MonoBehaviour
         SeedDetect.Seed.GetComponent<Seed>().Step[indexStep].gameObject.SetActive(true);
         indexStep++;
         Debug.Log(" indexStep = " + i);
-        next = false;
 
+        UpgradeParticles.Play();
+
+        next = false;
     }
 
 }
