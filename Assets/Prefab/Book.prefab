@@ -181,7 +181,7 @@ HingeJoint:
   m_UseAcceleration: 0
   m_Limits:
     min: -180
-    max: 0
+    max: -1
     bounciness: 0
     bounceMinVelocity: 0.2
     contactDistance: 0
@@ -782,7 +782,7 @@ HingeJoint:
   m_UseAcceleration: 0
   m_Limits:
     min: -180
-    max: 0
+    max: -1
     bounciness: 0
     bounceMinVelocity: 0.2
     contactDistance: 0
@@ -1093,7 +1093,7 @@ HingeJoint:
   m_UseAcceleration: 0
   m_Limits:
     min: -180
-    max: 0
+    max: -1
     bounciness: 0
     bounceMinVelocity: 0.2
     contactDistance: 0
@@ -1469,7 +1469,7 @@ HingeJoint:
   m_UseAcceleration: 0
   m_Limits:
     min: -180
-    max: 0
+    max: -1
     bounciness: 0
     bounceMinVelocity: 0.2
     contactDistance: 0
@@ -1780,7 +1780,7 @@ HingeJoint:
   m_UseAcceleration: 0
   m_Limits:
     min: -180
-    max: 0
+    max: -1
     bounciness: 0
     bounceMinVelocity: 0.2
     contactDistance: 0
