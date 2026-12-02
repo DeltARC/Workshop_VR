@@ -244,6 +244,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 7380066990429645707}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 737c9e8e33e48da42a8182c89aef1a94, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.65
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 737c9e8e33e48da42a8182c89aef1a94, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.65
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 737c9e8e33e48da42a8182c89aef1a94, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.65
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 737c9e8e33e48da42a8182c89aef1a94, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -282,6 +294,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 737c9e8e33e48da42a8182c89aef1a94, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 737c9e8e33e48da42a8182c89aef1a94, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 737c9e8e33e48da42a8182c89aef1a94, type: 3}
       propertyPath: m_Name
@@ -315,6 +331,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 7380066990429645707}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 19338c118539689478523724d1624849, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19338c118539689478523724d1624849, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19338c118539689478523724d1624849, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19338c118539689478523724d1624849, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -353,6 +381,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 19338c118539689478523724d1624849, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 19338c118539689478523724d1624849, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 19338c118539689478523724d1624849, type: 3}
       propertyPath: m_Name
@@ -377,6 +409,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 7380066990429645707}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: f50226908fccd5d489cf48034a6ddc23, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f50226908fccd5d489cf48034a6ddc23, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f50226908fccd5d489cf48034a6ddc23, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f50226908fccd5d489cf48034a6ddc23, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -415,6 +459,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: f50226908fccd5d489cf48034a6ddc23, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: f50226908fccd5d489cf48034a6ddc23, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: f50226908fccd5d489cf48034a6ddc23, type: 3}
       propertyPath: m_Name
@@ -448,6 +496,18 @@ PrefabInstance:
     m_TransformParent: {fileID: 7380066990429645707}
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 46a12aefe3bd87b45a15bc6757ff33f4, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 46a12aefe3bd87b45a15bc6757ff33f4, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 46a12aefe3bd87b45a15bc6757ff33f4, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.75
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 46a12aefe3bd87b45a15bc6757ff33f4, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
       objectReference: {fileID: 0}
@@ -486,6 +546,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 46a12aefe3bd87b45a15bc6757ff33f4, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 46a12aefe3bd87b45a15bc6757ff33f4, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 46a12aefe3bd87b45a15bc6757ff33f4, type: 3}
       propertyPath: m_Name
@@ -557,6 +621,10 @@ PrefabInstance:
     - target: {fileID: -8679921383154817045, guid: 9a54fa58ca3f7b3429b3e052d9ad6d16, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 9a54fa58ca3f7b3429b3e052d9ad6d16, type: 3}
+      propertyPath: m_ConstrainProportionsScale
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 9a54fa58ca3f7b3429b3e052d9ad6d16, type: 3}
       propertyPath: m_Name
