@@ -11,6 +11,7 @@ TagManager:
   - Water
   - Hand
   - Object
+  - Ground
   layers:
   - Default
   - TransparentFX
