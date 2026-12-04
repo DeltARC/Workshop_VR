@@ -11,7 +11,6 @@ public class RecipeStep : MonoBehaviour
     int indexStep = 0;
     bool delayactive = false;
     bool next = false;
-
     [SerializeField] public ParticleSystem UpgradeParticles;
     [SerializeField] public AudioSource UpgradeSound;
 
@@ -78,6 +77,10 @@ public class RecipeStep : MonoBehaviour
 
     void nextstep()
     {
+        foreach (Transform child in SeedDetect.Seed.transform)
+        {
+            child.gameObject.SetActive(false);
+        }
         SeedDetect.Seed.GetComponent<Seed>().Step[indexStep].gameObject.SetActive(true);
         indexStep++;
         Debug.Log(" indexStep = " + indexStep);

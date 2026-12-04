@@ -22,7 +22,7 @@ public class PlantRecipe : MonoBehaviour
     public bool[] AzelioCheck = new bool[5];
     public bool[] BiollanteCheck = new bool[6];
     public bool[] LyseaCheck = new bool[6];
-    public bool[] LillyCheck = new bool[4];
+    public bool[] FlatoliaCheck = new bool[4];
     public bool[] HeartyCheck = new bool[8];
     public bool[] YvisCheck = new bool[4];
 
@@ -33,7 +33,7 @@ public class PlantRecipe : MonoBehaviour
     private MonoScript[] Azelio = new MonoScript[5];    
     private MonoScript[] Biollante = new MonoScript[6];
     private MonoScript[] Lysea = new MonoScript[6];
-    private MonoScript[] Lilly = new MonoScript[4];
+    private MonoScript[] Flatolia = new MonoScript[4];
     private MonoScript[] Hearty = new MonoScript[8];
     private MonoScript[] Yvis = new MonoScript[4];
 
@@ -41,7 +41,7 @@ public class PlantRecipe : MonoBehaviour
     private int[] AzelioStep = new int[4];
     private int[] BiollanteStep = new int[4];
     private int[] LyseaStep = new int[4];
-    private int[] LillyStep = new int[4];
+    private int[] FlatoliaStep = new int[4];
     private int[] HeartyStep = new int[4];
     private int[] YvisStep = new int[4];
 
@@ -56,7 +56,7 @@ public class PlantRecipe : MonoBehaviour
         AzeSetup();
         BioSetup();
         LysSetup();
-        LilSetup();
+        FlaSetup();
         HeaSetup();
         YviSetup();
     }
@@ -101,11 +101,11 @@ public class PlantRecipe : MonoBehaviour
                 Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
                 RecipeStep.enabled = true;
             }
-            else if (other.GetComponent<Seed>().type == Seed.SeedType.Lilly)
+            else if (other.GetComponent<Seed>().type == Seed.SeedType.Flatolia)
             {
-                Selected = Lilly;
-                SelectedCheck = LillyCheck;
-                SelectedStep = LillyStep;
+                Selected = Flatolia;
+                SelectedCheck = FlatoliaCheck;
+                SelectedStep = FlatoliaStep;
                 IsSeed = true;
                 Debug.Log("IsSeed = " + IsSeed + " " + Selected.ToString());
                 RecipeStep.enabled = true;
@@ -183,16 +183,16 @@ public class PlantRecipe : MonoBehaviour
         LyseaStep[3] = 10;
     }
 
-    void LilSetup()
+    void FlaSetup()
     {
-        Lilly[0] = Sun;
-        Lilly[1] = Water;
-        Lilly[2] = Wait;
-        Lilly[3] = Fertilizer;
-        LillyStep[0] = 1;
-        LillyStep[1] = 3;
-        LillyStep[2] = 4;
-        LillyStep[3] = 10;
+        Flatolia[0] = Sun;
+        Flatolia[1] = Water;
+        Flatolia[2] = Wait;
+        Flatolia[3] = Fertilizer;
+        FlatoliaStep[0] = 1;
+        FlatoliaStep[1] = 3;
+        FlatoliaStep[2] = 4;
+        FlatoliaStep[3] = 10;
     }
 
     void HeaSetup()
