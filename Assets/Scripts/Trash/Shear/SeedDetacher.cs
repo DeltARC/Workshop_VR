@@ -15,11 +15,11 @@ public class SeedDetacher : MonoBehaviour
             return;
         }
 
-        SphereCollider sphere = seed.GetComponent<SphereCollider>();
+        BoxCollider box = seed.GetComponent<BoxCollider>();
         Rigidbody rb = seed.GetComponent<Rigidbody>();
         XRGrabInteractable grab = seed.GetComponent<XRGrabInteractable>();
 
-        if (sphere == null || rb == null || grab == null)
+        if (box == null || rb == null || grab == null)
         {
             Debug.LogError("Un composant nécessaire est absent de la plante !");
             return;
@@ -33,13 +33,13 @@ public class SeedDetacher : MonoBehaviour
         rb.useGravity = true;
         grab.enabled = true;
 
-        sphere.enabled = true;
-        sphere.isTrigger = false;
+        box.enabled = true;
+        box.isTrigger = false;
 
         foreach (Collider col in potColliders)
         {
-            if (col != sphere)
-                Physics.IgnoreCollision(sphere, col, true);
+            if (col != box)
+                Physics.IgnoreCollision(box, col, true);
         }
 
         seedDetect.Isplant = false;
@@ -50,22 +50,22 @@ public class SeedDetacher : MonoBehaviour
         if (flowerPot != null)
             flowerPot.isSeed = false;
 
-        StartCoroutine(RestorePotCollisions(sphere, potColliders));
+        StartCoroutine(RestorePotCollisions(box, potColliders));
 
         Debug.Log("Plante détachée du pot !");
     }
 
-    private IEnumerator RestorePotCollisions(SphereCollider sphere, Collider[] potColliders)
+    private IEnumerator RestorePotCollisions(BoxCollider box, Collider[] potColliders)
     {
         bool stillInsidePot = true;
 
-        while (stillInsidePot && sphere != null)
+        while (stillInsidePot && box != null)
         {
             stillInsidePot = false;
 
             foreach (Collider col in potColliders)
             {
-                if (col != null && col != sphere && sphere.bounds.Intersects(col.bounds))
+                if (col != null && col != box && box.bounds.Intersects(col.bounds))
                 {
                     stillInsidePot = true;
                     break;
@@ -75,12 +75,12 @@ public class SeedDetacher : MonoBehaviour
             yield return new WaitForFixedUpdate();
         }
 
-        if (sphere != null)
+        if (box != null)
         {
             foreach (Collider col in potColliders)
             {
-                if (col != null && col != sphere)
-                    Physics.IgnoreCollision(sphere, col, false);
+                if (col != null && col != box)
+                    Physics.IgnoreCollision(box, col, false);
             }
         }
     }
