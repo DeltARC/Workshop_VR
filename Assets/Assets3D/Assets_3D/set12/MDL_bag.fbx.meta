@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: ed7319dfbb53dfd4cbdd6c79df867dfa
+guid: 59da9adc0e71999479c54f84d4730862
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
@@ -7,8 +7,8 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: Paralaxe
-    second: {fileID: 2100000, guid: f3e3d59463f1035418b53671ef67722f, type: 2}
+      name: M_set12
+    second: {fileID: 2100000, guid: 050f361f8a0c37c42b4071037c8e5ffc, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
