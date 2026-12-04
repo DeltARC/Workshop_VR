@@ -2,6 +2,7 @@
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
+using System.Collections.Generic;
 
 [RequireComponent(typeof(XRGrabInteractable))]
 [RequireComponent(typeof(SeedDetacher))]
@@ -29,42 +30,53 @@ public class ShearCut : MonoBehaviour
         grabInteractable.activated.RemoveListener(OnActivated);
     }
 
-    // Appelé lorsque le joueur appuie sur la gâchette de l'index.
-
-
     private void OnActivated(ActivateEventArgs args)
     {
-        Debug.Log("//=== ACTIVATION CISAILLES ===");
+        Debug.Log("=== ACTIVATION CISAILLES ===");
 
-        SeedDetect[] pots = FindObjectsByType<SeedDetect>(FindObjectsSortMode.None);
+        Collider[] colliders = Physics.OverlapSphere(
+            transform.position,
+            detectionRadius,
+            ~0,
+            QueryTriggerInteraction.Collide
+        );
+
+        HashSet<SeedDetect> checkedPots = new HashSet<SeedDetect>();
 
         SeedDetect nearestPot = null;
-        float nearestDistance = detectionRadius;
+        float nearestDistance = float.MaxValue;
 
-        foreach (SeedDetect pot in pots)
+        foreach (Collider col in colliders)
         {
-            Debug.Log("POT : " + pot.name +
-                      " | Isplant : " + pot.Isplant +
-                      " | Seed : " + (pot.Seed != null ? pot.Seed.name : "NULL"));
+            SeedDetect pot = col.GetComponentInParent<SeedDetect>();
 
-            if (!pot.Isplant || pot.Seed == null)
+            if (pot == null || !checkedPots.Add(pot))
                 continue;
 
-            float distance = Vector3.Distance(transform.position, pot.Seed.transform.position);
+            float distance = Vector3.Distance(transform.position, pot.transform.position);
 
-            Debug.Log("//Distance plante : " + distance);
+            Debug.Log("Pot détecté : " + pot.name);
 
-            if (distance <= nearestDistance)
+            if (distance < nearestDistance)
             {
                 nearestDistance = distance;
                 nearestPot = pot;
             }
         }
 
-        if (nearestPot != null)
+        if (nearestPot == null)
         {
-            Debug.Log("//PLANTE COUPEE : " + nearestPot.Seed.name);
-            seedDetacher.DetachSeed(nearestPot);
+            Debug.Log("Aucun pot détecté !");
+            return;
         }
+
+        if (!nearestPot.Isplant || nearestPot.Seed == null)
+        {
+            Debug.Log("Le pot ne contient aucune plante.");
+            return;
+        }
+
+        Debug.Log("Plante trouvée : " + nearestPot.Seed.name);
+        seedDetacher.DetachSeed(nearestPot);
     }
 }
