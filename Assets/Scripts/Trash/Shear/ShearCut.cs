@@ -41,6 +41,8 @@ public class ShearCut : MonoBehaviour
             QueryTriggerInteraction.Collide
         );
 
+        Debug.Log("Colliders détectés : " + colliders.Length);
+
         HashSet<SeedDetect> checkedPots = new HashSet<SeedDetect>();
 
         SeedDetect nearestPot = null;
@@ -50,12 +52,20 @@ public class ShearCut : MonoBehaviour
         {
             SeedDetect pot = col.GetComponentInParent<SeedDetect>();
 
+            Debug.Log("Collider : " + col.name +
+                      " | Pot trouvé : " + (pot != null ? pot.name : "Aucun"));
+
             if (pot == null || !checkedPots.Add(pot))
                 continue;
 
-            float distance = Vector3.Distance(transform.position, pot.transform.position);
+            Debug.Log("Pot : " + pot.name +
+                      " | Isplant : " + pot.Isplant +
+                      " | Seed : " + (pot.Seed != null ? pot.Seed.name : "NULL"));
 
-            Debug.Log("Pot détecté : " + pot.name);
+            if (!pot.Isplant || pot.Seed == null)
+                continue;
+
+            float distance = Vector3.Distance(transform.position, pot.transform.position);
 
             if (distance < nearestDistance)
             {
@@ -66,17 +76,11 @@ public class ShearCut : MonoBehaviour
 
         if (nearestPot == null)
         {
-            Debug.Log("Aucun pot détecté !");
+            Debug.Log("Aucun pot contenant une plante détecté !");
             return;
         }
 
-        if (!nearestPot.Isplant || nearestPot.Seed == null)
-        {
-            Debug.Log("Le pot ne contient aucune plante.");
-            return;
-        }
-
-        Debug.Log("Plante trouvée : " + nearestPot.Seed.name);
+        Debug.Log("PLANTE COUPÉE : " + nearestPot.Seed.name);
         seedDetacher.DetachSeed(nearestPot);
     }
 }
