@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: M_flatolia
-  m_Shader: {fileID: -6465566751694194690, guid: 395d565b0cad15d46a5702355e184a17, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: b9f528af568009441a7f6ee7064aa074, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -25,11 +25,11 @@ Material:
     serializedVersion: 3
     m_TexEnvs:
     - _Base_color:
-        m_Texture: {fileID: 2800000, guid: b7018dbc366019843bd510da62023e00, type: 3}
+        m_Texture: {fileID: 2800000, guid: c87c2806c9045b2458400ebcdd537bda, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Emissive:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 2ce7e0759405ad94c854ca394d6a356a, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Metalness:
@@ -37,7 +37,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Normal:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 2ec9fb8914ff0b04982438f2d96ce9a5, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Roughness:
@@ -59,6 +59,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Alpha_float: 0.5
+    - _Emissive_float: 0
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Rough_float: 0
