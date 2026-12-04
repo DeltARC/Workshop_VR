@@ -28,8 +28,7 @@ public class SeedDetect : MonoBehaviour
             other.gameObject.GetComponent<XRGrabInteractable>().enabled = false;
             other.gameObject.GetComponent<Transform>().position = gameObject.transform.position + new Vector3(0,0.205f,0);
             other.gameObject.GetComponent<Transform>().rotation = new Quaternion(0,90,0,0);
-            other.gameObject.GetComponent<SphereCollider>().isTrigger = true;
-            
+            other.gameObject.GetComponent<BoxCollider>().isTrigger = true;
 
             Isplant = true;
         }

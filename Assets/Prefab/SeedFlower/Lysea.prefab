@@ -10,9 +10,10 @@ GameObject:
   m_Component:
   - component: {fileID: 7380066990429645707}
   - component: {fileID: 7265099092228876190}
-  - component: {fileID: 6986823210189405315}
   - component: {fileID: 8091532525651161487}
   - component: {fileID: 455877856806462256}
+  - component: {fileID: 6197247293862618279}
+  - component: {fileID: 5470373803253403677}
   m_Layer: 0
   m_Name: Lysea
   m_TagString: Untagged
@@ -58,27 +59,6 @@ MonoBehaviour:
   - {fileID: 9008095318850336918}
   - {fileID: 6249408992748065694}
   - {fileID: 8693040312766976210}
---- !u!135 &6986823210189405315
-SphereCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 101284833979667824}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Radius: 0.01
-  m_Center: {x: 0, y: 0, z: 0}
 --- !u!54 &8091532525651161487
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -235,6 +215,46 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!65 &6197247293862618279
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 101284833979667824}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.025, y: 0.025, z: 0.025}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5470373803253403677
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 101284833979667824}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2302188c2e7244547814ec3d27d608e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SeedColliderGrowth
+  stages:
+  - Center: {x: 0, y: 0.05, z: 0}
+    Size: {x: 0.025, y: 0.125, z: 0.025}
+  - Center: {x: 0, y: 0.08, z: 0}
+    Size: {x: 0.08, y: 0.2, z: 0.07}
+  - Center: {x: 0, y: 0.125, z: -0.015}
+    Size: {x: 0.1, y: 0.25, z: 0.09}
 --- !u!1001 &5995970913104616859
 PrefabInstance:
   m_ObjectHideFlags: 0

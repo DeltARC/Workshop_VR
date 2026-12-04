@@ -77,11 +77,15 @@ public class RecipeStep : MonoBehaviour
 
     void nextstep()
     {
-        foreach (Transform child in SeedDetect.Seed.transform)
+        for (int j = 0; j < SeedDetect.Seed.GetComponent<Seed>().Step.Length; j++)
         {
-            child.gameObject.SetActive(false);
+            SeedDetect.Seed.GetComponent<Seed>().Step[j].SetActive(false);
         }
         SeedDetect.Seed.GetComponent<Seed>().Step[indexStep].gameObject.SetActive(true);
+
+        SeedColliderGrowth colliderGrowth = SeedDetect.Seed.GetComponent<SeedColliderGrowth>();
+        colliderGrowth.ApplyStage(indexStep);
+
         indexStep++;
         Debug.Log(" indexStep = " + indexStep);
         next = false;
