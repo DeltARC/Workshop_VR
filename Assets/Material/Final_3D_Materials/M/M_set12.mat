@@ -13,7 +13,7 @@ Material:
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
   m_InvalidKeywords: []
-  m_LightmapFlags: 2
+  m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
@@ -58,10 +58,11 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Alpha_float: 0.5
+    - _Emissive_float: 0
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Rough_float: 0
+    - _alpha_flaot: 0.5
     m_Colors: []
   m_BuildTextureStacks: []
   m_AllowLocking: 1

@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 0b0e14b2cf7428f4886e8f041612c7eb
+guid: 65f3e8c5a8afa604a9bcc33708479e10
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
@@ -7,10 +7,10 @@ ModelImporter:
   - first:
       type: UnityEngine:Material
       assembly: UnityEngine.CoreModule
-      name: No Name
+      name: M_flatolia
     second: {fileID: 2100000, guid: bdbc8f5d13dbbd84895569e84d7f509a, type: 2}
   materials:
-    materialImportMode: 1
+    materialImportMode: 2
     materialName: 0
     materialSearch: 1
     materialLocation: 1
