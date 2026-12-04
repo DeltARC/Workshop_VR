@@ -9,13 +9,17 @@ public class SeedDetacher : MonoBehaviour
     public void DetachSeed(SeedDetect seedDetect)
     {
         GameObject seed = seedDetect.Seed;
-        Debug.Log("PLANTE : " + seed.name);
-        Debug.Log("PARENT AVANT COUPE : " + seed.transform.parent.name);
-        Debug.Log("NOMBRE D'ENFANTS : " + seed.transform.childCount);
+        Debug.Log("=== PLANTE A DETACHER ===");
+        Debug.Log("Nom : " + seed.name);
+        Debug.Log("Parent : " + seed.transform.parent.name);
+        Debug.Log("Enfants : " + seed.transform.childCount);
 
         foreach (Transform child in seed.transform)
         {
-            Debug.Log("ENFANT : " + child.name + " | Actif : " + child.gameObject.activeSelf);
+            Debug.Log(
+                "Enfant : " + child.name +
+                " | Actif : " + child.gameObject.activeSelf
+            );
         }
 
         // Récupère les composants de la graine.
