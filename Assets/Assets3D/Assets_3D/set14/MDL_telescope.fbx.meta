@@ -3,7 +3,12 @@ guid: 1df51e957ad01904fb41ae3d4f275ff7
 ModelImporter:
   serializedVersion: 24300
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_telescope
+    second: {fileID: 2100000, guid: 97d737afbf2bbee4096141ec04eae010, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
