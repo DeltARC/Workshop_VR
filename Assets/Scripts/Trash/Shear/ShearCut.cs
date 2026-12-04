@@ -30,27 +30,42 @@ public class ShearCut : MonoBehaviour
     }
 
     // Appelé lorsque le joueur appuie sur la gâchette de l'index.
+
     private void OnActivated(ActivateEventArgs args)
     {
-        Debug.Log("Activation des cisailles !");
-        // Recherche les colliders présents autour des cisailles.
-        Collider[] colliders = Physics.OverlapSphere(transform.position, detectionRadius);
+        // Recherche tous les pots présents dans la scène.
+        SeedDetect[] pots = FindObjectsByType<SeedDetect>(
+            FindObjectsSortMode.None
+        );
 
-        foreach (Collider col in colliders)
+        SeedDetect nearestPot = null;
+        float nearestDistance = detectionRadius;
+
+        foreach (SeedDetect pot in pots)
         {
-            // Recherche le script SeedDetect sur le pot ou ses parents.
-            SeedDetect seedDetect = col.GetComponentInParent<SeedDetect>();
-            if (seedDetect != null)
-                Debug.Log("Pot détecté : " + seedDetect.name + " | Graine : " + seedDetect.Seed);
-
-            // Ignore les objets qui ne sont pas des pots ou qui ne contiennent pas de graine.
-            if (seedDetect == null || !seedDetect.Isplant || seedDetect.Seed == null)
+            // Ignore les pots vides.
+            if (!pot.Isplant || pot.Seed == null)
                 continue;
 
-            // Demande au script spécialisé de détacher la graine.
-            seedDetacher.DetachSeed(seedDetect);
+            // Mesure la distance entre les cisailles et la plante.
+            float distance = Vector3.Distance(
+                transform.position,
+                pot.Seed.transform.position
+            );
 
-            return;
+            // Conserve le pot contenant la plante la plus proche.
+            if (distance <= nearestDistance)
+            {
+                nearestDistance = distance;
+                nearestPot = pot;
+            }
         }
+
+        // Si aucune plante n'est à portée, on ne fait rien.
+        if (nearestPot == null)
+            return;
+
+        // Demande le détachement de toute la plante.
+        seedDetacher.DetachSeed(nearestPot);
     }
 }

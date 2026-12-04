@@ -9,6 +9,14 @@ public class SeedDetacher : MonoBehaviour
     public void DetachSeed(SeedDetect seedDetect)
     {
         GameObject seed = seedDetect.Seed;
+        Debug.Log("PLANTE : " + seed.name);
+        Debug.Log("PARENT AVANT COUPE : " + seed.transform.parent.name);
+        Debug.Log("NOMBRE D'ENFANTS : " + seed.transform.childCount);
+
+        foreach (Transform child in seed.transform)
+        {
+            Debug.Log("ENFANT : " + child.name + " | Actif : " + child.gameObject.activeSelf);
+        }
 
         // Récupère les composants de la graine.
         SphereCollider sphere = seed.GetComponent<SphereCollider>();
