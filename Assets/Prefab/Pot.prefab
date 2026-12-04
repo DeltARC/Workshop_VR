@@ -605,6 +605,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3769872385052523297, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
+      propertyPath: lengthInSec
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3769872385052523297, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
       propertyPath: playOnAwake
       value: 0
       objectReference: {fileID: 0}
@@ -709,7 +713,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: f04860ff03e0cf844b8e4189e12cf16a, type: 3}
+  m_Resource: {fileID: 8300000, guid: 2d32a9fa5c8fdd44eba6303145952abd, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.2
   m_Pitch: 1
