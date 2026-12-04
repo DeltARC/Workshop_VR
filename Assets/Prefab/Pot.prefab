@@ -127,7 +127,7 @@ Transform:
   m_GameObject: {fileID: 3910646059576541801}
   serializedVersion: 2
   m_LocalRotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071068}
-  m_LocalPosition: {x: 0, y: 0, z: 0.01972}
+  m_LocalPosition: {x: 0, y: -0, z: 0.02073}
   m_LocalScale: {x: 2.04, y: 0.04079999, z: 2.04}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -709,7 +709,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 254b871c6b6b57246935b3e799e9979d, type: 3}
+  m_Resource: {fileID: 8300000, guid: f04860ff03e0cf844b8e4189e12cf16a, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 0.2
   m_Pitch: 1

@@ -9,6 +9,11 @@ public class SprayController : MonoBehaviour
     [SerializeField] private Transform trigger;
     [SerializeField] private Transform sprayPoint;
     [SerializeField] private GameObject spraySphere;
+    [Header("Audio")]
+[SerializeField] private AudioSource sprayAudio;
+    [Header("Water Projectile")]
+    [SerializeField] private float spraySpeed = 4f;
+    [SerializeField] private float sprayDistance = 5f;
     [SerializeField] private ParticleSystem sprayParticles;
 
     [Header("Trigger Settings")]
@@ -121,8 +126,13 @@ public class SprayController : MonoBehaviour
         }
 
         // Spray duration
+// Spray movement and duration
         if (isSpraying)
         {
+            spraySphere.transform.position +=
+                spraySphere.transform.forward *
+                spraySpeed * Time.deltaTime;
+
             sprayTimer -= Time.deltaTime;
 
             if (sprayTimer <= 0f)
@@ -142,6 +152,8 @@ public class SprayController : MonoBehaviour
         spraySphere.transform.rotation = sprayPoint.rotation;
 
         spraySphere.SetActive(true);
+
         sprayParticles.Play();
+        sprayAudio.Play();
     }
 }
