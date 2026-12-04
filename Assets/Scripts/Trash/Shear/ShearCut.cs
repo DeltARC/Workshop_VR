@@ -22,12 +22,30 @@ public class ShearCut : MonoBehaviour
 
     private void OnEnable()
     {
+        Debug.Log("SHEAR CUT : SCRIPT ACTIVE");
+
         grabInteractable.activated.AddListener(OnActivated);
+        grabInteractable.selectEntered.AddListener(OnSelectEntered);
+        grabInteractable.selectExited.AddListener(OnSelectExited);
     }
 
     private void OnDisable()
     {
+        Debug.Log("SHEAR CUT : SCRIPT DESACTIVE");
+
         grabInteractable.activated.RemoveListener(OnActivated);
+        grabInteractable.selectEntered.RemoveListener(OnSelectEntered);
+        grabInteractable.selectExited.RemoveListener(OnSelectExited);
+    }
+
+    private void OnSelectEntered(SelectEnterEventArgs args)
+    {
+        Debug.Log("SHEAR CUT : CISAILLES PRISES EN MAIN");
+    }
+
+    private void OnSelectExited(SelectExitEventArgs args)
+    {
+        Debug.Log("SHEAR CUT : CISAILLES RELACHEES");
     }
 
     private void OnActivated(ActivateEventArgs args)
