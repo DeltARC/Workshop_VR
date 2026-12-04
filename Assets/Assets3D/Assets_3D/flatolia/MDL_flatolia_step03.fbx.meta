@@ -9,6 +9,11 @@ ModelImporter:
       assembly: UnityEngine.CoreModule
       name: M_flatolia
     second: {fileID: 2100000, guid: bdbc8f5d13dbbd84895569e84d7f509a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: M_flatolia_emissive
+    second: {fileID: 2100000, guid: bfed686cd3fe4b945a2f89da0ad332ac, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
