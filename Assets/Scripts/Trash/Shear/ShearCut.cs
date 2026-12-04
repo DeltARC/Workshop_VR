@@ -36,27 +36,35 @@ public class ShearCut : MonoBehaviour
     {
         Debug.Log("=== ACTIVATION CISAILLES ===");
 
-        SeedDetect[] pots = FindObjectsByType<SeedDetect>(
-            FindObjectsSortMode.None
-        );
+        SeedDetect[] pots = FindObjectsByType<SeedDetect>(FindObjectsSortMode.None);
+
+        SeedDetect nearestPot = null;
+        float nearestDistance = detectionRadius;
 
         foreach (SeedDetect pot in pots)
         {
-            Debug.Log(
-                "POT : " + pot.name +
-                " | Isplant : " + pot.Isplant +
-                " | Seed : " + (pot.Seed != null ? pot.Seed.name : "NULL")
-            );
+            Debug.Log("POT : " + pot.name +
+                      " | Isplant : " + pot.Isplant +
+                      " | Seed : " + (pot.Seed != null ? pot.Seed.name : "NULL"));
 
             if (!pot.Isplant || pot.Seed == null)
                 continue;
 
-            float distance = Vector3.Distance(
-                transform.position,
-                pot.Seed.transform.position
-            );
+            float distance = Vector3.Distance(transform.position, pot.Seed.transform.position);
 
             Debug.Log("Distance plante : " + distance);
+
+            if (distance <= nearestDistance)
+            {
+                nearestDistance = distance;
+                nearestPot = pot;
+            }
+        }
+
+        if (nearestPot != null)
+        {
+            Debug.Log("PLANTE COUPEE : " + nearestPot.Seed.name);
+            seedDetacher.DetachSeed(nearestPot);
         }
     }
 }
