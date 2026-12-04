@@ -32,6 +32,7 @@ public class ShearCut : MonoBehaviour
     // Appelé lorsque le joueur appuie sur la gâchette de l'index.
     private void OnActivated(ActivateEventArgs args)
     {
+        Debug.Log("Activation des cisailles !");
         // Recherche les colliders présents autour des cisailles.
         Collider[] colliders = Physics.OverlapSphere(transform.position, detectionRadius);
 
@@ -39,6 +40,8 @@ public class ShearCut : MonoBehaviour
         {
             // Recherche le script SeedDetect sur le pot ou ses parents.
             SeedDetect seedDetect = col.GetComponentInParent<SeedDetect>();
+            if (seedDetect != null)
+                Debug.Log("Pot détecté : " + seedDetect.name + " | Graine : " + seedDetect.Seed);
 
             // Ignore les objets qui ne sont pas des pots ou qui ne contiennent pas de graine.
             if (seedDetect == null || !seedDetect.Isplant || seedDetect.Seed == null)
