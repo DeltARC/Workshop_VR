@@ -34,7 +34,7 @@ public class ShearCut : MonoBehaviour
 
     private void OnActivated(ActivateEventArgs args)
     {
-        Debug.Log("=== ACTIVATION CISAILLES ===");
+        Debug.Log("//=== ACTIVATION CISAILLES ===");
 
         SeedDetect[] pots = FindObjectsByType<SeedDetect>(FindObjectsSortMode.None);
 
@@ -52,7 +52,7 @@ public class ShearCut : MonoBehaviour
 
             float distance = Vector3.Distance(transform.position, pot.Seed.transform.position);
 
-            Debug.Log("Distance plante : " + distance);
+            Debug.Log("//Distance plante : " + distance);
 
             if (distance <= nearestDistance)
             {
@@ -63,7 +63,7 @@ public class ShearCut : MonoBehaviour
 
         if (nearestPot != null)
         {
-            Debug.Log("PLANTE COUPEE : " + nearestPot.Seed.name);
+            Debug.Log("//PLANTE COUPEE : " + nearestPot.Seed.name);
             seedDetacher.DetachSeed(nearestPot);
         }
     }

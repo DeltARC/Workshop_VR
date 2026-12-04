@@ -9,16 +9,16 @@ public class SeedDetacher : MonoBehaviour
     public void DetachSeed(SeedDetect seedDetect)
     {
         GameObject seed = seedDetect.Seed;
-        Debug.Log("=== PLANTE A DETACHER ===");
-        Debug.Log("Nom : " + seed.name);
-        Debug.Log("Parent : " + seed.transform.parent.name);
-        Debug.Log("Enfants : " + seed.transform.childCount);
+        Debug.Log("//=== PLANTE A DETACHER ===");
+        Debug.Log("//Nom : " + seed.name);
+        Debug.Log("//Parent : " + seed.transform.parent.name);
+        Debug.Log("//Enfants : " + seed.transform.childCount);
 
         foreach (Transform child in seed.transform)
         {
             Debug.Log(
-                "Enfant : " + child.name +
-                " | Actif : " + child.gameObject.activeSelf
+                "//Enfant : " + child.name +
+                "// | Actif : " + child.gameObject.activeSelf
             );
         }
 
@@ -30,7 +30,7 @@ public class SeedDetacher : MonoBehaviour
         // Vérifie que les composants nécessaires sont présents.
         if (sphere == null || rb == null || grab == null)
         {
-            Debug.LogError("Un composant nécessaire est absent de la graine !");
+            Debug.LogError("//Un composant nécessaire est absent de la graine !");
             return;
         }
 
@@ -70,7 +70,7 @@ public class SeedDetacher : MonoBehaviour
         // Attend que la graine soit sortie du pot avant de rétablir les collisions.
         StartCoroutine(RestorePotCollisions(sphere, potColliders));
 
-        Debug.Log("Graine détachée du pot !");
+        Debug.Log("//Graine détachée du pot !");
     }
 
     // Réactive les collisions lorsque la graine a quitté le pot.
