@@ -26,9 +26,9 @@ public class RecipeStep : MonoBehaviour
 
         if (RecipeSelected.Selected[i] == RecipeSelected.Wait && delayactive == false)
         {
-            Debug.Log("wait 30s");
+            Debug.Log("wait 10s");
             delayactive = true;
-            DoDelayAction(30);
+            DoDelayAction(10);
         }
 
         
