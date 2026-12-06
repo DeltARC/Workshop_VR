@@ -93,11 +93,7 @@ public class SprayController : MonoBehaviour
 
     private void DisableCurrentInput()
     {
-        if (currentInput != null)
-        {
-            currentInput.Disable();
             currentInput = null;
-        }
     }
 
     private void Update()
