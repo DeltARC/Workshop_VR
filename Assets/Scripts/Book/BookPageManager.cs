@@ -104,6 +104,11 @@ private IEnumerator MovePage(BookPage page)
 
     // Lance la rotation tant que la page est encore tournable.
     page.TurnPage();
+    Debug.Log("Début rotation : " + page.name);
+
+    page.TurnPage();
+
+    Debug.Log("IsRotating après appel : " + page.IsRotating);
 
     // Désactive immédiatement son interaction.
     page.IsTurnable = false;
@@ -125,6 +130,7 @@ private IEnumerator MovePage(BookPage page)
         Left.Remove(pageObject);
         Right.Insert(0, pageObject);
     }
+    Debug.Log("Fin rotation : " + page.name);
 
     // Actualise les états des pages.
     UpdatePageStates();

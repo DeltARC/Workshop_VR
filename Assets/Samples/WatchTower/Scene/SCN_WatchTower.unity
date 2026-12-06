@@ -2698,7 +2698,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BookPage
   IsTurnable: 0
   OnTheLeft: 0
-  rotationAxis: {x: 0, y: 1, z: 0}
+  rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
 --- !u!4 &123001892 stripped
 Transform:
@@ -7704,8 +7704,12 @@ MonoBehaviour:
   - {fileID: 1497859017}
   - {fileID: 1314735393}
   - {fileID: 1175664879}
-  leftRay: {fileID: 888238447}
-  rightRay: {fileID: 778591329}
+  leftRayOrigin: {fileID: 1097284158}
+  rightRayOrigin: {fileID: 707742219}
+  rayDistance: 5
+  pageLayerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
   leftActivate: {fileID: -5982496924579745919, guid: c348712bda248c246b8c49b3db54643f, type: 3}
   rightActivate: {fileID: 83097790271614945, guid: c348712bda248c246b8c49b3db54643f, type: 3}
 --- !u!4 &692111318 stripped
@@ -8390,17 +8394,6 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9020142729655689850, guid: a898b869ad35d5449bc46805a8210580, type: 3}
   m_PrefabInstance: {fileID: 18850119}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &778591329 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 2945826935290517874, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
-  m_PrefabInstance: {fileID: 63575180}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6803edce0201f574f923fd9d10e5b30a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &781474874
 GameObject:
   m_ObjectHideFlags: 0
@@ -9901,17 +9894,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 741ba030554698249b57cb6e4c30350a, type: 3}
---- !u!114 &888238447 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 657184242539281771, guid: d6878e1999eb4b44a9f5a263af86c185, type: 3}
-  m_PrefabInstance: {fileID: 63575180}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6803edce0201f574f923fd9d10e5b30a, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &891758473 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7561270163932296850, guid: 1d631433d98e08d489f2b1ac2a77b700, type: 3}
@@ -13250,7 +13232,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BookPage
   IsTurnable: 0
   OnTheLeft: 0
-  rotationAxis: {x: 0, y: 1, z: 0}
+  rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
 --- !u!65 &1175664881
 BoxCollider:
@@ -14789,7 +14771,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BookPage
   IsTurnable: 0
   OnTheLeft: 0
-  rotationAxis: {x: 0, y: 1, z: 0}
+  rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
 --- !u!1 &1320276116 stripped
 GameObject:
@@ -17125,7 +17107,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BookPage
   IsTurnable: 0
   OnTheLeft: 0
-  rotationAxis: {x: 0, y: 1, z: 0}
+  rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
 --- !u!1 &1504151239
 GameObject:
@@ -18086,7 +18068,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::BookPage
   IsTurnable: 1
   OnTheLeft: 0
-  rotationAxis: {x: 0, y: 1, z: 0}
+  rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
 --- !u!4 &1606856625 stripped
 Transform:
@@ -22188,15 +22170,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3439642560031181656, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.61
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 3439642560031181656, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.61
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 3439642560031181656, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.61
+      value: 0.75
       objectReference: {fileID: 0}
     - target: {fileID: 3439642560031181656, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
       propertyPath: m_LocalPosition.x
@@ -22285,6 +22267,10 @@ PrefabInstance:
     - target: {fileID: 5889388849548535132, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
       propertyPath: m_Layer
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 7514836018035310502, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.85
       objectReference: {fileID: 0}
     - target: {fileID: 7805534954137605537, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
       propertyPath: m_UseGravity

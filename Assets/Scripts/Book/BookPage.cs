@@ -14,7 +14,9 @@ public class BookPage : MonoBehaviour
 
     private Rigidbody rb;
     private Quaternion initialRotation;
+    private float currentAngle = 0f;
     private bool isRotating = false;
+
     public bool IsRotating => isRotating;
 
     private void Awake()
@@ -32,19 +34,18 @@ public class BookPage : MonoBehaviour
         if (!IsTurnable || isRotating)
             return;
 
-        float angle = OnTheLeft ? -180f : 180f;
+        float targetAngle = OnTheLeft
+            ? currentAngle - 180f
+            : currentAngle + 180f;
 
-        Quaternion targetRotation =
-            initialRotation * Quaternion.AngleAxis(angle, rotationAxis.normalized);
-
-        StartCoroutine(RotatePage(targetRotation));
+        StartCoroutine(RotatePage(targetAngle));
     }
 
-    private IEnumerator RotatePage(Quaternion targetRotation)
+    private IEnumerator RotatePage(float targetAngle)
     {
         isRotating = true;
 
-        Quaternion startRotation = transform.localRotation;
+        float startAngle = currentAngle;
         float elapsed = 0f;
 
         while (elapsed < rotationDuration)
@@ -54,16 +55,19 @@ public class BookPage : MonoBehaviour
             float progress = Mathf.Clamp01(elapsed / rotationDuration);
             float smoothProgress = Mathf.SmoothStep(0f, 1f, progress);
 
-            transform.localRotation = Quaternion.Slerp(
-                startRotation,
-                targetRotation,
-                smoothProgress
-            );
+            currentAngle = Mathf.Lerp(startAngle, targetAngle, smoothProgress);
+
+            transform.localRotation = initialRotation *
+                Quaternion.AngleAxis(currentAngle, rotationAxis.normalized);
 
             yield return null;
         }
 
-        transform.localRotation = targetRotation;
+        currentAngle = targetAngle;
+
+        transform.localRotation = initialRotation *
+            Quaternion.AngleAxis(currentAngle, rotationAxis.normalized);
+
         isRotating = false;
     }
 }
