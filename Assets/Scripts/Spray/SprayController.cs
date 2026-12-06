@@ -61,25 +61,48 @@ public class SprayController : MonoBehaviour
         DisableCurrentInput();
     }
 
-    private void OnGrab(SelectEnterEventArgs args)
+   private void OnGrab(SelectEnterEventArgs args)
+{
+    isHeld = true;
+
+    Transform current = args.interactorObject.transform;
+
+    bool isLeftHand = false;
+    bool isRightHand = false;
+
+    // Parcourt toute la hiérarchie de l'interacteur
+    while (current != null)
     {
-        isHeld = true;
+        string objectName = current.name.ToLower();
 
-        // Determine which hand holds the spray
-        string handName = args.interactorObject.transform
-            .root.name.ToLower();
+        if (objectName.Contains("left"))
+            isLeftHand = true;
 
-        if (handName.Contains("left"))
-        {
-            currentInput = leftTrigger.action;
-        }
-        else
-        {
-            currentInput = rightTrigger.action;
-        }
+        if (objectName.Contains("right"))
+            isRightHand = true;
 
-        currentInput.Enable();
+        current = current.parent;
     }
+
+    if (isLeftHand)
+    {
+        currentInput = leftTrigger.action;
+        Debug.Log("Spray : MAIN GAUCHE");
+    }
+    else if (isRightHand)
+    {
+        currentInput = rightTrigger.action;
+        Debug.Log("Spray : MAIN DROITE");
+    }
+    else
+    {
+        Debug.LogError("Impossible d'identifier la main !");
+        isHeld = false;
+        return;
+    }
+
+    Debug.Log("Input utilisé : " + currentInput.name);
+}
 
     private void OnRelease(SelectExitEventArgs args)
     {
