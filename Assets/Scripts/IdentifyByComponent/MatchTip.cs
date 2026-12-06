@@ -5,6 +5,7 @@ public class MatchTip : MonoBehaviour
 {
 
 [SerializeField] private GameObject FireVFX;
+[SerializeField] private GameObject AliveTip;
 [SerializeField] private GameObject DeadTip;
 [SerializeField] private AudioClip[] IgniteSounds;
 [SerializeField] private AudioSource audioSource;
@@ -33,6 +34,7 @@ private IEnumerator StopVFXAfterDelay()
         yield return new WaitForSeconds(5f);
         FireVFX.SetActive(false);
         stopVfxCoroutine = null;
+        AliveTip.SetActive(false);
         DeadTip.SetActive(true);
     }
 }
