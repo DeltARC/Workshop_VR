@@ -10,6 +10,8 @@ public class SeedDetect : MonoBehaviour
 
     public GameObject Pot;
 
+    [SerializeField] private AudioSource seedBuriedAudio;
+
     public GameObject Seed;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void OnCollisionEnter(Collision other)
@@ -38,6 +40,8 @@ public class SeedDetect : MonoBehaviour
             other.gameObject.GetComponent<Transform>().position = gameObject.transform.position + new Vector3(0,0.205f,0);
             other.gameObject.GetComponent<Transform>().rotation = new Quaternion(0,90,0,0);
             other.gameObject.GetComponent<BoxCollider>().isTrigger = true;
+
+            seedBuriedAudio.Play();
 
             Isplant = true;
         }
