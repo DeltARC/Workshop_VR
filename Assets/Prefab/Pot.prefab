@@ -69,6 +69,7 @@ MonoBehaviour:
   IsFilledByDirt: 0
   DirtLayer: {fileID: 3910646059576541801}
   Wet: {fileID: 2100000, guid: c490eb3e31d3dc34e894630a02c7cc2b, type: 2}
+  Dirt: {fileID: 2100000, guid: c5e79d57df73fa244a772e49860f4ef1, type: 2}
 --- !u!1 &3372219483446110119
 GameObject:
   m_ObjectHideFlags: 0
