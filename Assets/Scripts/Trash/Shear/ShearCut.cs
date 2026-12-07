@@ -2,6 +2,7 @@
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;
 using UnityEngine.XR.Interaction.Toolkit.Interactables;
+using System.Collections;
 using System.Collections.Generic;
 
 [RequireComponent(typeof(XRGrabInteractable))]
@@ -13,6 +14,23 @@ public class ShearCut : MonoBehaviour
 
     public AudioSource ShearAudio;
     public AudioClip[] ShearSounds;
+
+    [Header("Animation")]
+    [SerializeField] private Transform LeftSide;
+    [SerializeField] private Transform RightSide;
+    [SerializeField] private Transform Spring;
+
+    [SerializeField] private float LeftRotation = 15f;
+    [SerializeField] private float RightRotation = -15f;
+    [SerializeField] private float SpringScaleX = 0.5f;
+
+    [SerializeField] private float animationDuration = 0.1f;
+
+    private Quaternion leftInitialRotation;
+    private Quaternion rightInitialRotation;
+    private Vector3 springInitialScale;
+
+    private Coroutine animationCoroutine;
 
     private XRGrabInteractable grabInteractable;
     private SeedDetacher seedDetacher;
@@ -30,6 +48,10 @@ public class ShearCut : MonoBehaviour
     {
         grabInteractable = GetComponent<XRGrabInteractable>();
         seedDetacher = GetComponent<SeedDetacher>();
+
+        leftInitialRotation = LeftSide.localRotation;
+        rightInitialRotation = RightSide.localRotation;
+        springInitialScale = Spring.localScale;
     }
 
     private void OnEnable()
@@ -60,10 +82,65 @@ public class ShearCut : MonoBehaviour
         Debug.Log("SHEAR CUT : CISAILLES RELACHEES");
     }
 
+    private void AnimateShears()
+    {
+        if (animationCoroutine != null)
+            StopCoroutine(animationCoroutine);
+
+        animationCoroutine = StartCoroutine(ShearAnimation());
+    }
+
+    private IEnumerator ShearAnimation()
+    {
+        Quaternion leftTarget = leftInitialRotation * Quaternion.Euler(0, 0, LeftRotation);
+        Quaternion rightTarget = rightInitialRotation * Quaternion.Euler(0, 0, RightRotation);
+
+        Vector3 springTarget = new Vector3(
+            SpringScaleX,
+            springInitialScale.y,
+            springInitialScale.z
+        );
+
+        float elapsed = 0f;
+
+        while (elapsed < animationDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / animationDuration);
+
+            LeftSide.localRotation = Quaternion.Slerp(leftInitialRotation, leftTarget, t);
+            RightSide.localRotation = Quaternion.Slerp(rightInitialRotation, rightTarget, t);
+            Spring.localScale = Vector3.Lerp(springInitialScale, springTarget, t);
+
+            yield return null;
+        }
+
+        elapsed = 0f;
+
+        while (elapsed < animationDuration)
+        {
+            elapsed += Time.deltaTime;
+            float t = Mathf.Clamp01(elapsed / animationDuration);
+
+            LeftSide.localRotation = Quaternion.Slerp(leftTarget, leftInitialRotation, t);
+            RightSide.localRotation = Quaternion.Slerp(rightTarget, rightInitialRotation, t);
+            Spring.localScale = Vector3.Lerp(springTarget, springInitialScale, t);
+
+            yield return null;
+        }
+
+        LeftSide.localRotation = leftInitialRotation;
+        RightSide.localRotation = rightInitialRotation;
+        Spring.localScale = springInitialScale;
+
+        animationCoroutine = null;
+    }
+
     private void OnActivated(ActivateEventArgs args)
     {
         Debug.Log("=== ACTIVATION CISAILLES ===");
         PlayRandomSound(ShearAudio, ShearSounds);
+        AnimateShears();
 
         Collider[] colliders = Physics.OverlapSphere(
             transform.position,
