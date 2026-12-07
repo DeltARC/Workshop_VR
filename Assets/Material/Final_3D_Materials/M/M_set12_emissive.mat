@@ -59,7 +59,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Alpha_float: 0.5
-    - _Emissive_float: 0.5
+    - _Emissive_float: 2
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Rough_float: 0
