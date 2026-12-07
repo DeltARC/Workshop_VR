@@ -11,8 +11,20 @@ public class ShearCut : MonoBehaviour
     [Header("Detection")]
     [SerializeField] private float detectionRadius = 0.2f;
 
+    public AudioSource ShearAudio;
+    public AudioClip[] ShearSounds;
+
     private XRGrabInteractable grabInteractable;
     private SeedDetacher seedDetacher;
+
+    private void PlayRandomSound(AudioSource source, AudioClip[] sounds)
+    {
+        if (sounds.Length == 0) return;
+
+        AudioClip clip = sounds[Random.Range(0, sounds.Length)];
+
+        source.PlayOneShot(clip);
+    }
 
     private void Awake()
     {
@@ -51,6 +63,7 @@ public class ShearCut : MonoBehaviour
     private void OnActivated(ActivateEventArgs args)
     {
         Debug.Log("=== ACTIVATION CISAILLES ===");
+        PlayRandomSound(ShearAudio, ShearSounds);
 
         Collider[] colliders = Physics.OverlapSphere(
             transform.position,
