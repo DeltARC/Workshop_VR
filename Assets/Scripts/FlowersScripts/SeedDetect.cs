@@ -18,6 +18,15 @@ public class SeedDetect : MonoBehaviour
 
         if(other.gameObject.GetComponent<Seed>() && ReactingPot.IsFilledByDirt == true && Isplant == false)
         {
+            //Début de la partie rajoutée par Stan pour corriger le bug
+            XRGrabInteractable grab = other.gameObject.GetComponent<XRGrabInteractable>();
+
+            if (grab != null && grab.isSelected)
+            {
+                grab.interactionManager.SelectExit(grab.firstInteractorSelecting, grab);
+            }
+            //Fin de la partie rajoutée
+
             Debug.Log(other.gameObject.GetComponent<Seed>().type);
 
             Seed = other.gameObject;
