@@ -428,8 +428,8 @@ MonoBehaviour:
   LeftSide: {fileID: 7250580748574386782}
   RightSide: {fileID: 8645624286578887707}
   Spring: {fileID: 3760613283584977179}
-  LeftRotation: -15
-  RightRotation: 15
+  LeftRotation: -5
+  RightRotation: 5
   SpringScaleX: 65
   animationDuration: 0.25
 --- !u!114 &4610561027782099002

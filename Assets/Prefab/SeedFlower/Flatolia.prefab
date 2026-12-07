@@ -29,7 +29,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 101284833979667824}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 3, y: 3, z: 3}
   m_ConstrainProportionsScale: 1
@@ -40,7 +40,7 @@ Transform:
   - {fileID: 8502179133875203365}
   - {fileID: 1015832571970119912}
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
 --- !u!114 &7265099092228876190
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -234,7 +234,7 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.025, y: 0.025, z: 0.025}
+  m_Size: {x: 0.015, y: 0.015, z: 0.005}
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &3883389356431179622
 MonoBehaviour:
@@ -250,11 +250,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SeedColliderGrowth
   stages:
   - Center: {x: 0, y: 0.045, z: 0}
-    Size: {x: 0.13, y: 0.1, z: 0.025}
-  - Center: {x: 0, y: 0.075, z: 0}
-    Size: {x: 0.13, y: 0.16, z: 0.025}
-  - Center: {x: 0, y: 0.075, z: 0}
-    Size: {x: 0.13, y: 0.16, z: 0.025}
+    Size: {x: 0.08, y: 0.1, z: 0.005}
+  - Center: {x: 0, y: 0.065, z: 0}
+    Size: {x: 0.08, y: 0.15, z: 0.005}
+  - Center: {x: 0, y: 0.065, z: 0}
+    Size: {x: 0.015, y: 0.015, z: 0.005}
 --- !u!1001 &689700738727776003
 PrefabInstance:
   m_ObjectHideFlags: 0
