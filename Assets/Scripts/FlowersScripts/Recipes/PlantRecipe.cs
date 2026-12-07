@@ -1,5 +1,9 @@
+#if UNITY_EDITOR
 using UnityEditor;
+#endif
+using System;
 using UnityEngine;
+using UnityEngine.Serialization;
 using System.Collections;
 using System.Collections.Generic;
 
@@ -9,12 +13,30 @@ public class PlantRecipe : MonoBehaviour
     [SerializeField] public RecipeStep RecipeStep;
 
 
-    // Condition
-    public MonoScript Water;
-    public MonoScript Sun;
-    public MonoScript Shadow;
-    public MonoScript Fertilizer;
-    public MonoScript Wait;
+    // Condition : les MonoScript n'existent que dans l'éditeur, le build utilise les noms de type enregistrés
+#if UNITY_EDITOR
+    [FormerlySerializedAs("Water")] public MonoScript WaterScript;
+    [FormerlySerializedAs("Sun")] public MonoScript SunScript;
+    [FormerlySerializedAs("Shadow")] public MonoScript ShadowScript;
+    [FormerlySerializedAs("Fertilizer")] public MonoScript FertilizerScript;
+    [FormerlySerializedAs("Wait")] public MonoScript WaitScript;
+
+    private void OnValidate()
+    {
+        waterType = TypeName(WaterScript);
+        sunType = TypeName(SunScript);
+        shadowType = TypeName(ShadowScript);
+        fertilizerType = TypeName(FertilizerScript);
+        waitType = TypeName(WaitScript);
+    }
+
+    static string TypeName(MonoScript s) => s != null && s.GetClass() != null ? s.GetClass().AssemblyQualifiedName : null;
+#endif
+    [SerializeField, HideInInspector] string waterType, sunType, shadowType, fertilizerType, waitType;
+
+    public Type Water, Sun, Shadow, Fertilizer, Wait;
+
+    static Type Resolve(string n) => string.IsNullOrEmpty(n) ? null : Type.GetType(n);
 
 
     //Check
@@ -29,13 +51,13 @@ public class PlantRecipe : MonoBehaviour
     public bool[] SelectedCheck;
 
     //Recette
-    private MonoScript[] Nebuctalys = new MonoScript[3];
-    private MonoScript[] Azelio = new MonoScript[5];    
-    private MonoScript[] Biollante = new MonoScript[6];
-    private MonoScript[] Lysea = new MonoScript[6];
-    private MonoScript[] Flatolia = new MonoScript[4];
-    private MonoScript[] Hearty = new MonoScript[8];
-    private MonoScript[] Yvis = new MonoScript[4];
+    private Type[] Nebuctalys = new Type[3];
+    private Type[] Azelio = new Type[5];
+    private Type[] Biollante = new Type[6];
+    private Type[] Lysea = new Type[6];
+    private Type[] Flatolia = new Type[4];
+    private Type[] Hearty = new Type[8];
+    private Type[] Yvis = new Type[4];
 
     private int[] NebuctalysStep = new int[4];
     private int[] AzelioStep = new int[4];
@@ -48,10 +70,16 @@ public class PlantRecipe : MonoBehaviour
     public int[] SelectedStep;
 
 
-    public MonoScript[] Selected;
+    public Type[] Selected;
 
     private void Start()
     {
+        Water = Resolve(waterType);
+        Sun = Resolve(sunType);
+        Shadow = Resolve(shadowType);
+        Fertilizer = Resolve(fertilizerType);
+        Wait = Resolve(waitType);
+
         NebSetup();
         AzeSetup();
         BioSetup();
