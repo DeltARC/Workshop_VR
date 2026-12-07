@@ -8,7 +8,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: M_set13
-  m_Shader: {fileID: -6465566751694194690, guid: 395d565b0cad15d46a5702355e184a17, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: d98b69930af26e2438973d93b2198f50, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -29,7 +29,7 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Emissive:
-        m_Texture: {fileID: 0}
+        m_Texture: {fileID: 2800000, guid: 851420b1b17c8f342930e2678460fcd4, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _Metalness:
@@ -59,7 +59,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Alpha_float: 0.5
-    - _Emissive_float: 0
+    - _Emissive_float: 0.1
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Rough_float: 0
