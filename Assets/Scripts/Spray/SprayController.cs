@@ -9,8 +9,11 @@ public class SprayController : MonoBehaviour
     [SerializeField] private Transform trigger;
     [SerializeField] private Transform sprayPoint;
     [SerializeField] private GameObject spraySphere;
+
     [Header("Audio")]
-[SerializeField] private AudioSource sprayAudio;
+    [SerializeField] private AudioSource sprayAudio;
+    public AudioClip[] spraySounds;
+
     [Header("Water Projectile")]
     [SerializeField] private float spraySpeed = 4f;
     [SerializeField] private float sprayDistance = 5f;
@@ -162,6 +165,15 @@ public class SprayController : MonoBehaviour
         }
     }
 
+    private void PlayRandomSound(AudioSource source, AudioClip[] sounds)
+    {
+        if (sounds.Length == 0) return;
+
+        AudioClip clip = sounds[Random.Range(0, sounds.Length)];
+
+        source.PlayOneShot(clip);
+    }
+
     private void StartSpraying()
     {
         isSpraying = true;
@@ -173,6 +185,6 @@ public class SprayController : MonoBehaviour
         spraySphere.SetActive(true);
 
         sprayParticles.Play();
-        sprayAudio.Play();
+        PlayRandomSound(sprayAudio, spraySounds);
     }
 }

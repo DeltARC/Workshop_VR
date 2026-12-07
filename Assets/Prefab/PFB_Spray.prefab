@@ -5064,15 +5064,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: df3803e6937dc594c95f812b139629c4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.5144257
+      value: -0.703
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: df3803e6937dc594c95f812b139629c4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.411
+      value: 1.106
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: df3803e6937dc594c95f812b139629c4, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.1795015
+      value: 1.4689555
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: df3803e6937dc594c95f812b139629c4, type: 3}
       propertyPath: m_LocalRotation.w
@@ -5232,6 +5232,10 @@ MonoBehaviour:
   sprayPoint: {fileID: 5027481858497218883}
   spraySphere: {fileID: 5784684570325056}
   sprayAudio: {fileID: 7226807617841909171}
+  spraySounds:
+  - {fileID: 8300000, guid: a012a672947c40044a318cb37c60381b, type: 3}
+  - {fileID: 8300000, guid: 0f6080717f12a6f42a2b29f2b5e9fffe, type: 3}
+  - {fileID: 8300000, guid: a6a4e34e6a0940245932eb21d6eb0501, type: 3}
   spraySpeed: 4
   sprayDistance: 0.1
   sprayParticles: {fileID: 3020294869091226456}
@@ -5257,6 +5261,7 @@ MonoBehaviour:
   sprayPoint: {fileID: 1703631040633379003}
   spraySphere: {fileID: 0}
   sprayAudio: {fileID: 7226807617841909171}
+  spraySounds: []
   spraySpeed: 4
   sprayDistance: 5
   sprayParticles: {fileID: 3020294869091226456}
@@ -5469,7 +5474,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 423749b450ba3bc48a78476a462512cb, type: 3}
+  m_Resource: {fileID: 0}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
