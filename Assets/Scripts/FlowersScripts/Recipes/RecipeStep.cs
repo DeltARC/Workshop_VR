@@ -45,7 +45,7 @@ public class RecipeStep : MonoBehaviour
         if (i <= RecipeSelected.Selected.Length)
         {
 
-            if (other.GetComponent(RecipeSelected.Selected[i].GetClass()))
+            if (other.GetComponent(RecipeSelected.Selected[i]))
             {
                 RecipeSelected.SelectedCheck[i] = true;
                 i++;
