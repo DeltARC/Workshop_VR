@@ -6,6 +6,7 @@ public class ReactingPot : MonoBehaviour
     private bool HasASeed = false;
 
     [SerializeField] private GameObject DirtLayer;
+    [SerializeField] private Material Wet;
     
     public void OnTriggerEnter(Collider other)
     {
@@ -22,6 +23,13 @@ public class ReactingPot : MonoBehaviour
 
             IsFilledByDirt = true;
             Destroy(dirtBall.gameObject);
+        }
+
+        if(other.GetComponent<Waterball>() && IsFilledByDirt)
+        {
+            Debug.Log("Wet");
+
+            DirtLayer.GetComponent<MeshRenderer>().material = Wet;
         }
     }
 }

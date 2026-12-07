@@ -68,6 +68,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ReactingPot
   IsFilledByDirt: 0
   DirtLayer: {fileID: 3910646059576541801}
+  Wet: {fileID: 2100000, guid: c490eb3e31d3dc34e894630a02c7cc2b, type: 2}
 --- !u!1 &3372219483446110119
 GameObject:
   m_ObjectHideFlags: 0
@@ -532,21 +533,26 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlantRecipe
   RecipeStep: {fileID: -3891534167017084297}
-  Water: {fileID: 11500000, guid: 028a982e0a22ad246b36f3d348c3835b, type: 3}
-  Sun: {fileID: 11500000, guid: e37c2f2e954223e47ab37c01d9a69ac4, type: 3}
-  Shadow: {fileID: 11500000, guid: 9c27288b623d4bb48b8e7726e1267a0a, type: 3}
-  Fertilizer: {fileID: 11500000, guid: b31c77d40f41306489eba931fb76be08, type: 3}
-  Wait: {fileID: 0}
+  WaterScript: {fileID: 11500000, guid: 028a982e0a22ad246b36f3d348c3835b, type: 3}
+  SunScript: {fileID: 11500000, guid: e37c2f2e954223e47ab37c01d9a69ac4, type: 3}
+  ShadowScript: {fileID: 11500000, guid: 9c27288b623d4bb48b8e7726e1267a0a, type: 3}
+  FertilizerScript: {fileID: 11500000, guid: b31c77d40f41306489eba931fb76be08, type: 3}
+  WaitScript: {fileID: 0}
+  waterType: WaterBall, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  sunType: Sun, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  shadowType: Shadow, Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+  fertilizerType: FertilizerBall, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  waitType: 
   NebuctalysCheck: 000000
   AzelioCheck: 0000000000
   BiollanteCheck: 000000000000
   LyseaCheck: 000000000000
-  LillyCheck: 00000000
+  FlatoliaCheck: 00000000
   HeartyCheck: 0000000000000000
   YvisCheck: 00000000
   SelectedCheck: 
   SelectedStep: 
-  Selected: []
 --- !u!114 &2075246921870954975
 MonoBehaviour:
   m_ObjectHideFlags: 0
