@@ -33,5 +33,7 @@ public class BurnPlant : MonoBehaviour
 
         // Active la quatrième étape
         seed.Step[3].SetActive(true);
+
+        Debug.Log("PLANTE BRÛLÉE : " + seed.type);
     }
 }
