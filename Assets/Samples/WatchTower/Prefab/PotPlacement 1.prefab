@@ -334,6 +334,7 @@ GameObject:
   - component: {fileID: 6177207942087385983}
   - component: {fileID: 9087772259425217032}
   - component: {fileID: 512393981677910365}
+  - component: {fileID: 2316032331174184267}
   m_Layer: 0
   m_Name: Plane
   m_TagString: Untagged
@@ -420,10 +421,24 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7552316936917270725}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3ed572e655f3eb142ae9ee4be5004b68, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingObject
   amplitude: 0.1
   speed: 0.5
+--- !u!114 &2316032331174184267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7552316936917270725}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 919e644b290d056469aa4497add7d0c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContinuousMovementUp
+  amplitude: 0.25
+  speed: 1
