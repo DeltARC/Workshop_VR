@@ -113,8 +113,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.028850257, y: 0.02736864, z: 0.027730253}
-  m_Center: {x: 0.00078205764, y: 0.0015381456, z: 0.010424059}
+  m_Size: {x: 0.015, y: 0.015, z: 0.02}
+  m_Center: {x: 0, y: 0, z: 0.02}
 --- !u!114 &6262709057008088088
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -243,6 +243,7 @@ GameObject:
   - component: {fileID: 3454472001780206131}
   - component: {fileID: 8135348953390510435}
   - component: {fileID: 39015803075803994}
+  - component: {fileID: 1113478707263716010}
   m_Layer: 0
   m_Name: UnderPotVisual
   m_TagString: Untagged
@@ -322,6 +323,28 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!64 &1113478707263716010
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4860348507203132502}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4755429381239341076, guid: 1bc28b96325c0bd42a15432514cd12c8, type: 3}
 --- !u!1 &7552316936917270725
 GameObject:
   m_ObjectHideFlags: 0
@@ -334,6 +357,7 @@ GameObject:
   - component: {fileID: 6177207942087385983}
   - component: {fileID: 9087772259425217032}
   - component: {fileID: 512393981677910365}
+  - component: {fileID: 2316032331174184267}
   m_Layer: 0
   m_Name: Plane
   m_TagString: Untagged
@@ -420,10 +444,24 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 7552316936917270725}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 3ed572e655f3eb142ae9ee4be5004b68, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FloatingObject
   amplitude: 0.1
   speed: 0.5
+--- !u!114 &2316032331174184267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7552316936917270725}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 919e644b290d056469aa4497add7d0c9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ContinuousMovementUp
+  amplitude: 0.25
+  speed: 1
