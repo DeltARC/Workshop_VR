@@ -11,5 +11,12 @@ private void OnTriggerEnter(Collider other)
         {
             fireVFX.SetActive(true);
         }
+
+        WaterBall waterBall = other.GetComponentInParent<WaterBall>();
+
+        if (waterBall)
+        {
+            fireVFX.SetActive(false);
+        }
     }
 }
