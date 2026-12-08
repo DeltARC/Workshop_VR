@@ -24,7 +24,23 @@ public class BurnPlant : MonoBehaviour
             return;
         }
 
-        // Désactive tous les modèles de la plante
+        // Vérifie que la plante est au stade 1 ou 2
+        if (!seed.Step[0].activeSelf && !seed.Step[1].activeSelf)
+            return;
+
+        // Désactive le mesh de la graine
+        foreach (Transform child in seed.transform)
+        {
+            if (child.gameObject != seed.Step[0] &&
+                child.gameObject != seed.Step[1] &&
+                child.gameObject != seed.Step[2] &&
+                child.gameObject != seed.Step[3])
+            {
+                child.gameObject.SetActive(false);
+            }
+        }
+
+        // Désactive toutes les étapes
         foreach (GameObject step in seed.Step)
         {
             if (step != null)
