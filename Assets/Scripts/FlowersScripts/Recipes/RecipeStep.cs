@@ -97,4 +97,22 @@ public class RecipeStep : MonoBehaviour
         
     }
 
+
+    // DEBUT AJOUT : RESET DE LA PROGRESSION
+    public void ResetProgress()
+    {
+        StopAllCoroutines();
+
+        i = 0;
+        indexStep = 0;
+        delayactive = false;
+        next = false;
+
+        enabled = false;
+
+        Debug.Log("Progression des étapes réinitialisée !");
+    }
+    // FIN AJOUT : RESET DE LA PROGRESSION
+
+
 }

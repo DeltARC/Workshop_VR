@@ -25,6 +25,18 @@ public class SeedDetacher : MonoBehaviour
             return;
         }
 
+
+        // DEBUT AJOUT : RESET DE LA RECETTE DU POT
+        PlantRecipe plantRecipe = seedDetect.GetComponentInParent<PlantRecipe>();
+
+        if (plantRecipe == null)
+            plantRecipe = seedDetect.GetComponentInChildren<PlantRecipe>(true);
+
+        if (plantRecipe != null)
+            plantRecipe.ResetRecipe();
+        // FIN AJOUT : RESET DE LA RECETTE DU POT
+
+
         Collider[] potColliders = seedDetect.GetComponentsInChildren<Collider>();
 
         seed.transform.SetParent(null);

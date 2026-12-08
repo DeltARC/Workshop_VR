@@ -252,6 +252,33 @@ public class PlantRecipe : MonoBehaviour
 
     }
 
+
+
+    // DEBUT AJOUT : RESET DE LA RECETTE
+    public void ResetRecipe()
+    {
+        IsSeed = false;
+
+        System.Array.Clear(NebuctalysCheck, 0, NebuctalysCheck.Length);
+        System.Array.Clear(AzelioCheck, 0, AzelioCheck.Length);
+        System.Array.Clear(BiollanteCheck, 0, BiollanteCheck.Length);
+        System.Array.Clear(LyseaCheck, 0, LyseaCheck.Length);
+        System.Array.Clear(FlatoliaCheck, 0, FlatoliaCheck.Length);
+        System.Array.Clear(HeartyCheck, 0, HeartyCheck.Length);
+        System.Array.Clear(YvisCheck, 0, YvisCheck.Length);
+
+        Selected = null;
+        SelectedCheck = null;
+        SelectedStep = null;
+
+        if (RecipeStep != null)
+            RecipeStep.ResetProgress();
+
+        Debug.Log("Progression de la recette réinitialisée !");
+    }
+    // FIN AJOUT : RESET DE LA RECETTE
+
+
 }
 
 
