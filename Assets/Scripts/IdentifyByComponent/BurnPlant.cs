@@ -24,8 +24,11 @@ public class BurnPlant : MonoBehaviour
             return;
         }
 
-        // Vérifie que la plante est au stade 1 ou 2
-        if (!seed.Step[0].activeSelf && !seed.Step[1].activeSelf)
+        // Vérifie que la plante est minimum au stade 1
+        if (!seed.Step[0].activeSelf &&
+            !seed.Step[1].activeSelf &&
+            !seed.Step[2].activeSelf &&
+            !seed.Step[3].activeSelf)
             return;
 
         // Désactive le mesh de la graine
