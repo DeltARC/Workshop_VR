@@ -63,7 +63,7 @@ Material:
     - _QueueControl: 0
     - _QueueOffset: 0
     - _Rough_float: 0
-    - _alpha_flaot: 0.5
+    - _alpha_flaot: 0.7
     m_Colors: []
   m_BuildTextureStacks: []
   m_AllowLocking: 1
