@@ -24,7 +24,26 @@ public class BurnPlant : MonoBehaviour
             return;
         }
 
-        // Désactive tous les modèles de la plante
+        // Vérifie que la plante est minimum au stade 1
+        if (!seed.Step[0].activeSelf &&
+            !seed.Step[1].activeSelf &&
+            !seed.Step[2].activeSelf &&
+            !seed.Step[3].activeSelf)
+            return;
+
+        // Désactive le mesh de la graine
+        foreach (Transform child in seed.transform)
+        {
+            if (child.gameObject != seed.Step[0] &&
+                child.gameObject != seed.Step[1] &&
+                child.gameObject != seed.Step[2] &&
+                child.gameObject != seed.Step[3])
+            {
+                child.gameObject.SetActive(false);
+            }
+        }
+
+        // Désactive toutes les étapes
         foreach (GameObject step in seed.Step)
         {
             if (step != null)
@@ -33,5 +52,7 @@ public class BurnPlant : MonoBehaviour
 
         // Active la quatrième étape
         seed.Step[3].SetActive(true);
+
+        Debug.Log("PLANTE BRÛLÉE : " + seed.type);
     }
 }
