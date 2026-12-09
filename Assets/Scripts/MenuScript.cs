@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.SceneManagement;
 
 public class MenuScript : MonoBehaviour
 {
@@ -19,6 +18,5 @@ public class MenuScript : MonoBehaviour
         audioSource.Play();
 
         ControlUI.SetActive(false);
-
     }
 }
