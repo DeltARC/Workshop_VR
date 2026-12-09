@@ -19,7 +19,7 @@ public class WalkSound : MonoBehaviour
     {
         if (sounds.Length == 0) return;
 
-        AudioClip clip = sounds[Random.Range(0, sounds.Length)];
+        //AudioClip clip = sounds[Random.Range(0, sounds.Length)];
 
         source.PlayOneShot(clip);
     }
@@ -32,12 +32,12 @@ public class WalkSound : MonoBehaviour
 
         if (player)
         {
-            walkAudio.enabled = true;
-            PlayRandomSound(walkAudio, walkSound);
+            //walkAudio.enabled = true;
+            //PlayRandomSound(walkAudio, walkSound);
         }
         else
         {
-            walkAudio.enabled = false;
+            //walkAudio.enabled = false;
         }
     }
 }
