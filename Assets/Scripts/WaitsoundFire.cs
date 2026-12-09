@@ -10,7 +10,7 @@ public class WaitsoundFire : MonoBehaviour
 
     private void Update()
     {
-        if(!AudioSource.isPlaying && isloop)
+        if(!AudioSource.isPlaying && !isloop)
         {
             AudioSource.clip = AudioLoop;
             AudioSource.loop = true;

@@ -21,7 +21,7 @@ public class WalkSound : MonoBehaviour
 
         //AudioClip clip = sounds[Random.Range(0, sounds.Length)];
 
-        source.PlayOneShot(clip);
+        //source.PlayOneShot(clip);
     }
 
     private void FixedUpdate()
