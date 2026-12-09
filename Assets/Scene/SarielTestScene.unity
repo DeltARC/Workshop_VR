@@ -1764,6 +1764,18 @@ PrefabInstance:
       propertyPath: ControlUI
       value: 
       objectReference: {fileID: 1507281134}
+    - target: {fileID: 7478086767587649855, guid: 186c52fb184c2cd40a6d8553dee92911, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0.00000017881393
+      objectReference: {fileID: 0}
+    - target: {fileID: 7478086767587649855, guid: 186c52fb184c2cd40a6d8553dee92911, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7478086767587649855, guid: 186c52fb184c2cd40a6d8553dee92911, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: -0.5000001
+      objectReference: {fileID: 0}
     - target: {fileID: 8945208022151341650, guid: 186c52fb184c2cd40a6d8553dee92911, type: 3}
       propertyPath: m_Name
       value: ControlUi
