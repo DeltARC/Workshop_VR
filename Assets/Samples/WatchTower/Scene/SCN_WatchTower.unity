@@ -5075,6 +5075,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 25.877
       objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: 08f17c7f0250c5444a2506fa6075bb2c, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e77f95ff13e7e264f9c0b9e19f959bf3, type: 2}
     - target: {fileID: 919132149155446097, guid: 08f17c7f0250c5444a2506fa6075bb2c, type: 3}
       propertyPath: m_Name
       value: MDL_magnifing_glass
@@ -16396,7 +16400,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ccf407a56b1c05e4c8e374d0dc5b4cef, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -2.0292
+      value: -1.9926
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: ccf407a56b1c05e4c8e374d0dc5b4cef, type: 3}
       propertyPath: m_LocalPosition.y
