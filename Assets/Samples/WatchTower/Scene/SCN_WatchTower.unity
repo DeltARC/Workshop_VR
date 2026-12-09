@@ -640,38 +640,8 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 4860348507203132502, guid: a898b869ad35d5449bc46805a8210580, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 18850121}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: a898b869ad35d5449bc46805a8210580, type: 3}
---- !u!1 &18850120 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 4860348507203132502, guid: a898b869ad35d5449bc46805a8210580, type: 3}
-  m_PrefabInstance: {fileID: 18850119}
-  m_PrefabAsset: {fileID: 0}
---- !u!64 &18850121
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 18850120}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 4755429381239341076, guid: 1bc28b96325c0bd42a15432514cd12c8, type: 3}
 --- !u!4 &21347441 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 741ba030554698249b57cb6e4c30350a, type: 3}
@@ -4885,6 +4855,26 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1232773085800179240, guid: 7d2280f3d2f069d4fb7fe0544bc9b1a9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5312590568180509601, guid: 7d2280f3d2f069d4fb7fe0544bc9b1a9, type: 3}
+      propertyPath: m_Size.x
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5312590568180509601, guid: 7d2280f3d2f069d4fb7fe0544bc9b1a9, type: 3}
+      propertyPath: m_Size.y
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5312590568180509601, guid: 7d2280f3d2f069d4fb7fe0544bc9b1a9, type: 3}
+      propertyPath: m_Size.z
+      value: 0.02
+      objectReference: {fileID: 0}
+    - target: {fileID: 5312590568180509601, guid: 7d2280f3d2f069d4fb7fe0544bc9b1a9, type: 3}
+      propertyPath: m_Center.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5312590568180509601, guid: 7d2280f3d2f069d4fb7fe0544bc9b1a9, type: 3}
+      propertyPath: m_Center.y
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
@@ -22503,6 +22493,10 @@ PrefabInstance:
     - target: {fileID: 90003261297720156, guid: b6941e4e89643da41a0a782013eff97f, type: 3}
       propertyPath: specialChance
       value: 0.01
+      objectReference: {fileID: 0}
+    - target: {fileID: 163218500385850997, guid: b6941e4e89643da41a0a782013eff97f, type: 3}
+      propertyPath: Priority
+      value: 64
       objectReference: {fileID: 0}
     - target: {fileID: 4734226196039781495, guid: b6941e4e89643da41a0a782013eff97f, type: 3}
       propertyPath: m_LocalPosition.x

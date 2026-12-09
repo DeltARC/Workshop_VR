@@ -244,6 +244,7 @@ GameObject:
   - component: {fileID: 8135348953390510435}
   - component: {fileID: 39015803075803994}
   - component: {fileID: 1113478707263716010}
+  - component: {fileID: 6686605328304761741}
   m_Layer: 0
   m_Name: UnderPotVisual
   m_TagString: Untagged
@@ -341,6 +342,28 @@ MeshCollider:
   m_IsTrigger: 0
   m_ProvidesContacts: 0
   m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 4755429381239341076, guid: 1bc28b96325c0bd42a15432514cd12c8, type: 3}
+--- !u!64 &6686605328304761741
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4860348507203132502}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30

@@ -340,8 +340,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 0.026987981, y: 0.02698798, z: 0.022689449}
-  m_Center: {x: 0.0000000023283064, y: 0.000000010710208, z: 0.011357025}
+  m_Size: {x: 0.02, y: 0.02, z: 0.02}
+  m_Center: {x: 0, y: 0.000000010710208, z: 0}
 --- !u!54 &8938806546239051026
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -604,7 +604,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: 7d55a85e4546ff244b5d894a993b7ff5, type: 3}
   m_PlayOnAwake: 0
-  m_Volume: 0.2
+  m_Volume: 0.1
   m_Pitch: 1
   Loop: 0
   Mute: 0
@@ -782,12 +782,14 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1833964641025502635, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
-      insertIndex: -1
+      insertIndex: 3
       addedObject: {fileID: 5754744768968282300}
-    - targetCorrespondingSourceObject: {fileID: 1833964641025502635, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2196633709879389836}
   m_SourcePrefab: {fileID: 100100000, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
+--- !u!82 &2196633709879389836 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 5481390857077444506, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
+  m_PrefabInstance: {fileID: 5939629200547684630}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &3137481342370029472 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8784095021156482742, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
@@ -811,103 +813,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ParticlesType
   particleType: 0
---- !u!82 &2196633709879389836
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5412834540707974333}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 2d32a9fa5c8fdd44eba6303145952abd, type: 3}
-  m_PlayOnAwake: 0
-  m_Volume: 0.2
-  m_Pitch: 1
-  Loop: 0
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
 --- !u!198 &7366916730908744247 stripped
 ParticleSystem:
   m_CorrespondingSourceObject: {fileID: 3769872385052523297, guid: f3f50b231fb6fed4f8d7a02b8530f167, type: 3}
