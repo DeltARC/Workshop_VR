@@ -627,7 +627,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: f3a48b4cdebde56438647e8163f53b45, type: 3}
+  m_Resource: {fileID: 8300000, guid: c401ec864bc28794495dab48f7d39128, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -635,7 +635,7 @@ AudioSource:
   Mute: 0
   Spatialize: 0
   SpatializePostEffects: 0
-  Priority: 128
+  Priority: 150
   DopplerLevel: 1
   MinDistance: 1
   MaxDistance: 500
@@ -727,7 +727,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.3
+      value: 0.22
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -735,23 +735,23 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalRotation.x
-      value: -0.5
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.5
+      value: 0.70710677
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.5
+      value: 0.70710677
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: -180
+      value: -90
       objectReference: {fileID: 0}
     - target: {fileID: 3383025523657221989, guid: 18a640e7f451f4e4ca93840b6b08c13a, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
