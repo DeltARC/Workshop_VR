@@ -12075,6 +12075,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 48964dd952aaff648b5a5f93ef2ec0de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1357072644}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 48964dd952aaff648b5a5f93ef2ec0de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1357072645}
     - targetCorrespondingSourceObject: {fileID: 1043440751371363276, guid: 48964dd952aaff648b5a5f93ef2ec0de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1030272130}
@@ -14967,11 +14970,108 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12e473bf9e7a2b643b5d2d2f180f7d0b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectCollisionSound
-  collisionSound: {fileID: 8300000, guid: 2d32a9fa5c8fdd44eba6303145952abd, type: 3}
+  collisionSound: {fileID: 8300000, guid: 73b6ee8009f7a184d9614871fb6830a0, type: 3}
   volume: 1
   playOnce: 0
   targetTag: Ground
   minCollisionForce: 0.1
+--- !u!82 &1357072645
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1357072638}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 0.2
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1358298604
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -19272,6 +19372,10 @@ PrefabInstance:
     - target: {fileID: 3556117526336630458, guid: cc0f7e76f975b3942bdb49aadaa32a32, type: 3}
       propertyPath: m_Name
       value: Shear
+      objectReference: {fileID: 0}
+    - target: {fileID: 3642099705538666203, guid: cc0f7e76f975b3942bdb49aadaa32a32, type: 3}
+      propertyPath: ShearAudio
+      value: 
       objectReference: {fileID: 0}
     - target: {fileID: 4184423084312605696, guid: cc0f7e76f975b3942bdb49aadaa32a32, type: 3}
       propertyPath: m_LocalPosition.x
