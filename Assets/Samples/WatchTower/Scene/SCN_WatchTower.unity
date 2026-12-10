@@ -8251,6 +8251,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 8412517441526077542, guid: 334d72a725345b64ca1c4fe69189be68, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8591198049412213077, guid: 334d72a725345b64ca1c4fe69189be68, type: 3}
       propertyPath: m_LocalScale.x
       value: 1
@@ -15817,7 +15821,7 @@ AudioSource:
     m_Curve:
     - serializedVersion: 3
       time: 0
-      value: 0
+      value: 1
       inSlope: 0
       outSlope: 0
       tangentMode: 0
