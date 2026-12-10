@@ -19,6 +19,10 @@ public class BookPage : MonoBehaviour
 
     public bool IsRotating => isRotating;
 
+    public AudioSource PageAudio;
+
+    public AudioClip[] PageSounds;
+
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
@@ -27,6 +31,15 @@ public class BookPage : MonoBehaviour
         rb.useGravity = false;
 
         initialRotation = transform.localRotation;
+    }
+
+    private void PlayRandomSound(AudioSource source, AudioClip[] sounds)
+    {
+        if (sounds.Length == 0) return;
+
+        AudioClip clip = sounds[Random.Range(0, sounds.Length)];
+
+        source.PlayOneShot(clip);
     }
 
     public void TurnPage()
@@ -59,6 +72,8 @@ public class BookPage : MonoBehaviour
 
             transform.localRotation = initialRotation *
                 Quaternion.AngleAxis(currentAngle, rotationAxis.normalized);
+
+            PlayRandomSound(PageAudio, PageSounds);
 
             yield return null;
         }
