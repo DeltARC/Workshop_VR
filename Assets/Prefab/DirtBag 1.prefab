@@ -46,6 +46,7 @@ GameObject:
   - component: {fileID: 8625536398078461081}
   - component: {fileID: 8728295978672840775}
   - component: {fileID: 6943715268608919329}
+  - component: {fileID: 7959754669619998524}
   m_Layer: 0
   m_Name: DirtBag 1
   m_TagString: Untagged
@@ -381,6 +382,23 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!114 &7959754669619998524
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5562755812075463119}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12e473bf9e7a2b643b5d2d2f180f7d0b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectCollisionSound
+  collisionSound: {fileID: 8300000, guid: de1aa7677f2496a41ada742de0614b89, type: 3}
+  volume: 1
+  playOnce: 0
+  targetTag: Ground
+  minCollisionForce: 0.1
 --- !u!1 &5751686570102978623
 GameObject:
   m_ObjectHideFlags: 0
