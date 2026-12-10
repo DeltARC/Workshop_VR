@@ -2,53 +2,59 @@ using UnityEngine;
 
 public class WalkSound : MonoBehaviour
 {
-    // prendre la position du joueur, la soustraire a sa position actuel si elle change bruit de pas.
-
+    // Main camera pour deplacement reel / XR pour déplacement avec le joystick
+    [Header("Références")]
     [SerializeField] private AudioSource walkAudio;
-    public AudioClip[] walkSound;
-    [SerializeField] private GameObject player;
-    private float playerActualPosition;
-    private float playerY;
+    [SerializeField] private AudioClip[] walkSounds;
+    [SerializeField] private Transform player;
+
+    [Header("Réglages")]
+    [SerializeField] private float stepDistance = 0.7f;
+    [SerializeField] private float minSpeed = 0.1f;
+    [SerializeField] private Vector2 pitchRange = new Vector2(0.9f, 1.1f);
+
+    private Vector3 lastPosition;
+    private float distanceAccumulated;
+    private int lastClipIndex = -1;
 
     private void Start()
     {
-        transform.localPosition = new Vector3(0, 0, 0);
+        lastPosition = player.position;
     }
 
-    private void playerPosition()
+    private void Update()
     {
-        //for (float i = playerActualPosition.Count - 1; i > 0; i--)
+        Vector3 current = player.position;
+
+        Vector3 delta = current - lastPosition;
+        delta.y = 0f;
+        lastPosition = current;
+
+        float speed = delta.magnitude / Time.deltaTime;
+
+        if (speed < minSpeed) return;
+
+        distanceAccumulated += delta.magnitude;
+
+        if (distanceAccumulated >= stepDistance)
         {
-            //float j = Random.Range(0, i + 1);
-            //SlabsColors temp = playerActualPosition[i]; // temps recoit eau (colorList[i] a toujour l'eau)
-            //playerActualPosition[i] = playerActualPosition[j]; // eau recoit jus (colorList[i] a mtn du jus)
-            //playerActualPosition[j] = temp; // jus recoit temp (colorList[j] a mtn de l'eau)
+            distanceAccumulated = 0f;
+            PlayRandomSound();
         }
     }
 
-    private void PlayRandomSound(AudioSource source, AudioClip[] sounds)
+    private void PlayRandomSound()
     {
-        if (sounds.Length == 0) return;
+        if (walkSounds.Length == 0) return;
 
-        AudioClip clip = sounds[Random.Range(0, sounds.Length)];
-
-        source.PlayOneShot(clip);
-    }
-
-    private void FixedUpdate()
-    {
-        // il faut trouver la position de player, Dire que si il bouge a la seconde joue 
-        //playerX = player.transform.position.x;
-        //playerY = player.transform.position.y;
-
-        //if ()
+        int index;
+        do
         {
-            //walkAudio.enabled = true;
-            //PlayRandomSound(walkAudio, walkSound);
-        }
-        //else
-        {
-            //walkAudio.enabled = false;
-        }
+            index = Random.Range(0, walkSounds.Length);
+        } while (walkSounds.Length > 1 && index == lastClipIndex);
+        lastClipIndex = index;
+
+        walkAudio.pitch = Random.Range(pitchRange.x, pitchRange.y);
+        walkAudio.PlayOneShot(walkSounds[index]);
     }
 }
