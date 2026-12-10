@@ -131,6 +131,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PotPlacement 1
       objectReference: {fileID: 0}
+    - target: {fileID: 5979753042514974181, guid: a898b869ad35d5449bc46805a8210580, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 9020142729655689850, guid: a898b869ad35d5449bc46805a8210580, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.31499156
