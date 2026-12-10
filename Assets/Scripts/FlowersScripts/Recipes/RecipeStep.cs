@@ -2,6 +2,7 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 using Unity.XR.CoreUtils;
+using System;
 
 public class RecipeStep : MonoBehaviour
 {
@@ -13,6 +14,14 @@ public class RecipeStep : MonoBehaviour
     bool next = false;
     [SerializeField] public ParticleSystem UpgradeParticles;
     [SerializeField] public AudioSource UpgradeSound;
+
+    // DEBUT AJOUT : FERTILIZER FEEDBACK
+    [Header("Fertilizer Feedback")]
+    [SerializeField] private GameObject FertilizerFeedbackLayer;
+    [SerializeField] private float fertilizerFeedbackDuration = 1.5f;
+
+    private Coroutine fertilizerFeedbackCoroutine;
+    // FIN AJOUT : FERTILIZER FEEDBACK
 
     private void Update()
     {
@@ -30,33 +39,44 @@ public class RecipeStep : MonoBehaviour
             DoDelayAction(10);
         }
 
-        
+
     }
+
 
 
     private void OnTriggerEnter(Collider other)
     {
-
-        //Debug.Log(other.GetComponent(RecipeSelected.Selected[i].GetClass()));
-        //Debug.Log("Step to grow = "+ RecipeSelected.SelectedStep[indexStep]);
-
-
-
-        if (i <= RecipeSelected.Selected.Length)
+        // DEBUT AJOUT : DETECTION DE L'ENGRAIS A CHAQUE CONTACT
+        if (RecipeSelected.Fertilizer != null &&
+            other.GetComponent(RecipeSelected.Fertilizer) != null)
         {
+            Debug.Log("ENGRAIS DETECTE : AFFICHAGE FEEDBACK");
+            ShowFertilizerFeedback();
+        }
+        // FIN AJOUT : DETECTION DE L'ENGRAIS
 
-            if (other.GetComponent(RecipeSelected.Selected[i]))
+        // VALIDATION NORMALE DE LA RECETTE
+        if (i < RecipeSelected.Selected.Length)
+        {
+            Type expectedType = RecipeSelected.Selected[i];
+
+            Debug.Log("INGREDIENT ATTENDU : " + expectedType);
+            Debug.Log("OBJET DETECTE : " + other.name);
+
+            Component detected = other.GetComponent(expectedType);
+
+            if (detected != null)
             {
+                Debug.Log("INGREDIENT VALIDE : " + expectedType.Name);
+
                 RecipeSelected.SelectedCheck[i] = true;
                 i++;
+
                 Debug.Log(" I = " + i);
             }
         }
-
-
-
-
     }
+
 
 
     void DoDelayAction(float delayTime)
@@ -94,7 +114,7 @@ public class RecipeStep : MonoBehaviour
         UpgradeParticles.Play();
         UpgradeSound.Play();
 
-        
+
     }
 
 
@@ -114,5 +134,27 @@ public class RecipeStep : MonoBehaviour
     }
     // FIN AJOUT : RESET DE LA PROGRESSION
 
+    // DEBUT AJOUT : AFFICHAGE DU FERTILIZER FEEDBACK
+    private void ShowFertilizerFeedback()
+    {
+        if (FertilizerFeedbackLayer == null)
+            return;
 
+        if (fertilizerFeedbackCoroutine != null)
+            StopCoroutine(fertilizerFeedbackCoroutine);
+
+        fertilizerFeedbackCoroutine = StartCoroutine(HideFertilizerFeedback());
+    }
+
+    private IEnumerator HideFertilizerFeedback()
+    {
+        FertilizerFeedbackLayer.SetActive(true);
+
+        yield return new WaitForSeconds(fertilizerFeedbackDuration);
+
+        FertilizerFeedbackLayer.SetActive(false);
+
+        fertilizerFeedbackCoroutine = null;
+    }
+    // FIN AJOUT : AFFICHAGE DU FERTILIZER FEEDBACK
 }
