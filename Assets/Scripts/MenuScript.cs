@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class MenuScript : MonoBehaviour
 {
@@ -13,9 +14,15 @@ public class MenuScript : MonoBehaviour
 
     public void PlayButton()
     {
-        //play sound
+        StartCoroutine(PlayAndClose());
+    }
+
+    private IEnumerator PlayAndClose()
+    {
         audioSource.clip = buttonPressedSound;
         audioSource.Play();
+
+        yield return new WaitForSeconds(buttonPressedSound.length);
 
         ControlUI.SetActive(false);
     }
