@@ -144,7 +144,7 @@ MonoBehaviour:
   OnTheLeft: 0
   rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
-  PageAudio: {fileID: 0}
+  PageAudio: {fileID: 8236947445813042659}
   PageSounds:
   - {fileID: 8300000, guid: 3a703f0f1cccb5e42a37c6c5c0ec6b42, type: 3}
   - {fileID: 8300000, guid: 0e2d3d6541f9c0d4fab520d0e7495167, type: 3}
@@ -890,7 +890,7 @@ MonoBehaviour:
   OnTheLeft: 0
   rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
-  PageAudio: {fileID: 0}
+  PageAudio: {fileID: 4892292930415493259}
   PageSounds:
   - {fileID: 8300000, guid: 3a703f0f1cccb5e42a37c6c5c0ec6b42, type: 3}
   - {fileID: 8300000, guid: 0e2d3d6541f9c0d4fab520d0e7495167, type: 3}
@@ -1147,7 +1147,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 0.2
   m_Pitch: 1
   Loop: 0
@@ -1345,7 +1345,7 @@ MonoBehaviour:
   OnTheLeft: 0
   rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
-  PageAudio: {fileID: 0}
+  PageAudio: {fileID: 7738408947464712625}
   PageSounds:
   - {fileID: 8300000, guid: 3a703f0f1cccb5e42a37c6c5c0ec6b42, type: 3}
   - {fileID: 8300000, guid: 0e2d3d6541f9c0d4fab520d0e7495167, type: 3}
@@ -1602,7 +1602,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 0.2
   m_Pitch: 1
   Loop: 0
@@ -1893,7 +1893,7 @@ MonoBehaviour:
   OnTheLeft: 0
   rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
-  PageAudio: {fileID: 0}
+  PageAudio: {fileID: 6374490484723628588}
   PageSounds:
   - {fileID: 8300000, guid: 3a703f0f1cccb5e42a37c6c5c0ec6b42, type: 3}
   - {fileID: 8300000, guid: 0e2d3d6541f9c0d4fab520d0e7495167, type: 3}
@@ -2150,7 +2150,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 0.2
   m_Pitch: 1
   Loop: 0
@@ -2348,7 +2348,7 @@ MonoBehaviour:
   OnTheLeft: 0
   rotationAxis: {x: 0, y: 0, z: -1}
   rotationDuration: 0.5
-  PageAudio: {fileID: 0}
+  PageAudio: {fileID: 8441720167045962006}
   PageSounds:
   - {fileID: 8300000, guid: 3a703f0f1cccb5e42a37c6c5c0ec6b42, type: 3}
   - {fileID: 8300000, guid: 0e2d3d6541f9c0d4fab520d0e7495167, type: 3}
@@ -2605,7 +2605,7 @@ AudioSource:
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 0}
-  m_PlayOnAwake: 1
+  m_PlayOnAwake: 0
   m_Volume: 0.2
   m_Pitch: 1
   Loop: 0

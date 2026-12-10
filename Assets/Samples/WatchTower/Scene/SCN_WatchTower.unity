@@ -19112,10 +19112,6 @@ PrefabInstance:
       propertyPath: m_Name
       value: Shear
       objectReference: {fileID: 0}
-    - target: {fileID: 3642099705538666203, guid: cc0f7e76f975b3942bdb49aadaa32a32, type: 3}
-      propertyPath: ShearAudio
-      value: 
-      objectReference: {fileID: 0}
     - target: {fileID: 4184423084312605696, guid: cc0f7e76f975b3942bdb49aadaa32a32, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.257
@@ -22268,25 +22264,9 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 175.967
       objectReference: {fileID: 0}
-    - target: {fileID: 4892292930415493259, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
-      propertyPath: m_PlayOnAwake
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 5044979941106348317, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
       propertyPath: m_Name
       value: Book
-      objectReference: {fileID: 0}
-    - target: {fileID: 6374490484723628588, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
-      propertyPath: m_PlayOnAwake
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7738408947464712625, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
-      propertyPath: m_PlayOnAwake
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 8441720167045962006, guid: 31aef80729a17af459bb5aeea8c7ffec, type: 3}
-      propertyPath: m_PlayOnAwake
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

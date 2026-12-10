@@ -424,7 +424,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShearCut
   detectionRadius: 0.2
-  ShearAudio: {fileID: 0}
+  ShearAudio: {fileID: 308227047811486940}
   ShearSounds:
   - {fileID: 8300000, guid: 578ebf44e01d3d945b52895336791b47, type: 3}
   - {fileID: 8300000, guid: ce6bf243ddf3b1d49a35d44198de0059, type: 3}
